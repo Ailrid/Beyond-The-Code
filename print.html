@@ -36,10 +36,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-b1f36520.js";
+            window.path_to_searchindex_js = "searchindex-19d50489.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-7dc859d2.js"></script>
+        <script src="toc-a52ea914.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -183,15 +183,15 @@
 </blockquote>
 <p>本仓库收录了我个人在闲暇时间所写的一些关于**技术底层、范式演进、哲学人文（胡言乱语）**的思考杂谈将其整理成册。</p>
 <p>文中所表达的观点与方案仅代表个人在特定时期的探索与认知，未必绝对完美，仅供参考与探讨。</p>
+<p>文章分为三个大部分：话题、哲学、总结，其主题如下。</p>
+<p>话题：关于社会现象、历史问题、日常发现的记录和探讨，包含强烈的个人见解和写作风格。</p>
+<p>哲学：关于哲学问题的讨论，论证更为严密，抽象难度较高。</p>
+<p>总结：对于人生、个人经历的阶段性和系统性的总结。</p>
 <hr>
 <p>有些想法终究需要落于笔端。无论是关于技术范式的演变、时代浪潮的更迭，还是纯粹的技术笔记，若一直憋在脑海里，便失去了交流与沉淀的意义。</p>
 <p>如今市面上充斥着纷繁嘈杂的争論，却鲜有逻辑严密、触及本质的剖析。遂决心整理本仓库，将这些日子关于技术与哲学的沉淀公之于众。</p>
 <p>文字一出，便有了自己的生命。不知未来会有多少读者驻足于此，但哪怕这些拙见只能为你带来些许视野之外的启发、促使你重新审视某些习以为常的概念，这也算是我在这个世界上留下一丝微弱但真实的痕迹。若能借此让技术与思想的世界稍变好微芒分毫，我便感激不尽。</p>
-<p>注：本仓库无固定阅读顺序，每个文章之间关联并不很强。</p>
-<h2 id="其他"><a class="header" href="#其他">其他</a></h2>
-<p>仓库中除了标准的markdown外还有两个小工具。</p>
-<p>pages：由我编写的一个使用vue构建的，静态渲染markdown的小项目，采用“组件即文档”的设计理念，pages下的每个vue组件即是一个可动态挂载并渲染的markdown文章。</p>
-<p>compiler：由我使用rust编写的一个小编译器，将markdown文章字符串解析并翻译成vue组件。</p>
+<p>Github Pages: https://ailrid.github.io/Beyond-The-Code/</p>
 <div style="break-before: page; page-break-before: always;"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css">
 <h1 id="编程语言范式与计算机哲学史"><a class="header" href="#编程语言范式与计算机哲学史">编程语言范式与计算机哲学史</a></h1>
 <h2 id="话题函数式编程"><a class="header" href="#话题函数式编程">话题：函数式编程</a></h2>
@@ -717,6 +717,24 @@ const IntList = List(i32); // 在编译期把 i32 类型传进去，直接生成
 <p><strong>这正是为什么你总会产生一种奇怪的幻觉——好像模型确实“一代比一代强”，却永远都差了那最关键的“最后一点”。</strong></p>
 <p>把工程上的调优与营销手段里的算力猫鼠游戏，误认为是算法主体智慧的无限进化，这不仅是对技术的无知，更是对这场宏大商业叙事的无脑信服。这些人实际上只是在一个精明编织的工程幻象里，心甘情愿地让渡出了自己最珍贵的深度思考能力。</p>
 <p>但这套依靠算力拆东墙补西墙的工程戏法，终究是有极限的。迟早有一天，这种猫捉老鼠的游戏会耗尽大众与资本的耐心。AI 终将卸下被神化的光环，重回它原本的位置——<strong>它只是一件极其优秀的工具，是成熟工程师与程序员的“副驾驶”，而绝不可能成为替你思考、替你承担后果的“全职保姆”。</strong></p>
+<h2 id="补充ai下的人性"><a class="header" href="#补充ai下的人性">补充：AI下的人性</a></h2>
+<p>技术本身是中立的并无善恶之分，可是为什么当下的互联网上却总能看见一些人凭借AI来阴阳怪气抨击别人呢？</p>
+<p>在现在的互联网上，任何只要类似于说“AI不够行”的言论都会被一群人蜂拥而至的围攻，反击的言论包括但不限于以下这些：“你还活在2022年”，“用点好的AI吧”。</p>
+<p>如果你问这些反驳你的人用AI做出来了什么，他们却会将话题转移到别的地方，例如“ChatGPT或者Claude又证明了xxx定理，并通过了lean验证将代码公开在了GitHub上”。</p>
+<p>如果你继续下去并说“很多AI证明被证明是错误的已经撤回了”，“AI论文的自然语言和lean证明之间存在出入，而且lean编译无误也不代表绝对的逻辑正确，只能保证步骤是正确的”，他们又会说“你不要抓着这些细节不放”“你知道什么是lean吗？lean编译通过就代表证明正确”。</p>
+<p>这类人，我称之为<strong>AI小子</strong>，本身大多数都是相当浅薄且无知的人。</p>
+<p>到最后，甚至连陶哲轩这样的数学家都成了被这些人嘲笑的对象，这实在太过于荒谬，那么问题究竟在哪儿呢？</p>
+<p><strong>问题已经不出在了AI上，而出在了人性上。</strong></p>
+<hr>
+<p><strong>这些人想要讨论的问题，根本就不是AI能力强不强，这对他们而言根本不重要，他们想看的只是“权威”被挑战和别人踢下台的快感而已。</strong></p>
+<p>他们在现实生活里往往是生活非常贫乏的人，他们没有真正完成过任何能够让自己骄傲的作品，也没有克服高耗能思考的能力，为了获取一点廉价的优越感，只能通过贬低别人的成就，像鸵鸟一样欺骗自己，告诉自己“那些人也不过如此”。</p>
+<p>当这群人看到AI好似做到了连陶哲轩都无法解决的问题，这种“这些旧时代权威被AI打的落花流水”的快感便在他们自欺欺人的大脑中生成。</p>
+<p>当这群人看到AI好完成了程序员们需要几个月才能构建的系统，这种“写程序也不过如此，这些程序员现在和我已经没有区别”的快感便在他们自欺欺人的大脑中生成。</p>
+<p>当这群人看到AI生成了一幅幅画作与视频，这种“你们这些花钱学美术音乐的人都在浪费时间，我轻而易举就可以做到你们的水平”的快感便在他们自欺欺人的大脑中生成。</p>
+<p>哪怕AI的证明可能有错，哪怕AI写出来的代码是一坨勉强能跑的弗兰肯斯坦怪物，哪怕AI生成的画作与视频充满了诡异的上色和高光，<strong>这些都不重要，因为优越感已经产生，我已经相信我比你强。</strong></p>
+<p>这背后的错误在于，<strong>把工具的能力错误的延伸成了自己的能力</strong>。</p>
+<p>用我们之前的话来结束这个话题，那就是</p>
+<p>“如果 AI 真的能无门槛地爆发出恐怖的效率，那么那些早已有深厚知识、完整主体性的人，只会在 AI 的加持下飞得更高，而于此同时，一个放弃了第一对真叶、让渡了思考主权的人，还在沉溺在靠着几句 Prompt 就能生成一个Demo、增加一个新功能、感觉自己把所有人都踩在了脚下的快感中。”</p>
 <div style="break-before: page; page-break-before: always;"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css">
 <h1 id="符号主义下的人工智能"><a class="header" href="#符号主义下的人工智能">符号主义下的人工智能</a></h1>
 <h2 id="前言"><a class="header" href="#前言">前言</a></h2>
@@ -913,7 +931,7 @@ const IntList = List(i32); // 在编译期把 i32 类型传进去，直接生成
 <p>机器人之所以不会用手撑地，是因为它的控制代码根本不敢在运行时对自身进行这种深度自指。它只能顺着工程师给定的单向求解路径死板运行，直至砸向地面。</p>
 <p>这根本不是算力够不够大、网络深不深的问题，<strong>这是离散计算范式与物理真实实在之间最深邃的本体论沟壑。</strong></p>
 <p>今天工业界和学术界有些人试图搞“动态架构”——让神经网络在运行时自发地增加节点、修剪分支，试图以此来实现真正的在线学习。这完全是在隔靴搔痒。在符号的世界里，你无法用一个死板的符号规则，去产生超越符号规则之外的真变化。规则内的“变”，不是真正的“生”，那只不过是在静态的符号迷宫里，从房间 A 走到了房间 B，而整座迷宫依然是绝对冰冷、脱离时间、无法回看自身的凝固实体。</p>
-<p><strong>或许，智能，不可计算？至少，在现在的数学与逻辑框架下，或许不可行？</strong></p>
+<p><strong>或许，智能，不可计算？至少，在现在的数学与逻辑框架下，或许不可行？</strong>（此问题在我的《哲学：纯粹符号系统》中有更加详细的讨论）</p>
 <blockquote class="blockquote-tag blockquote-tag-important">
 <p class="blockquote-tag-title"><svg viewbox="0 0 16 16" width="18" height="18"><path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>Important</p>
 <p>我无法严格的论证这件事，因为没有任何严格证据表明智能在计算与逻辑之外，但是同样也没有任何严格的证据表明在之内。</p>
@@ -1013,338 +1031,7 @@ const IntList = List(i32); // 在编译期把 i32 类型传进去，直接生成
 <p>当现代 AI 试图在一个没有物理时间、无法逻辑自指、被剥离了连续物理实在的离散图灵机迷宫里，去寻找所谓超越人脑的绝对智能时，再怎样的智能也只能停留在“好用的工具”的层面，而远达不到所谓的通用人工智能。</p>
 <p>鸟不需要像飞机那样消耗航空煤油，但它们都在同一片大气的重力场里翱翔，需要遵循同样的空气动力学设计， AI 可以不走人类大脑的具体生化路径，但它若想获得真正的智能，就无法逃逸出这个宇宙最底层的物理本体与逻辑铁律。</p>
 <div style="break-before: page; page-break-before: always;"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css">
-<h1 id="纯粹符号形式系统"><a class="header" href="#纯粹符号形式系统">纯粹符号形式系统</a></h1>
-<h2 id="话题数学凭什么是对的"><a class="header" href="#话题数学凭什么是对的">话题：数学凭什么是对的</a></h2>
-<p>本篇的目的是，建立一个自洽的，在纯粹的符号形式系统内部适用的体系（注意我这里限定的一个关键词语，纯粹的，在后面的文章中我将会解释什么是“纯粹的符号形式系统”），来解释下面这个问题：推理到底是在做什么？凭什么推理得到的结果在现实世界是对的？什么是数学能够表达的？什么是数学表达不了的？</p>
-<p>逻辑原子主义虽然已经是上个世纪的哲学体系，也有许多学说和假设已经在现代被扬弃，但其提供的研究符号与形式系统的工具是强力的。其中不乏有维特根斯坦这样的璀璨人物，虽然其在后期否定了自己前期在《逻辑哲学论》中的大部分理论，但并不意味着《逻辑哲学论》中的观点是错误的，只是对于现实世界和自然语言这样复杂的领域内，或许并不适用。而我们今天，就在纯粹符号形式系统，从《逻辑哲学论》其中的一句话开始，我们今天的讨论——一切逻辑命题都是反复同义。</p>
-<hr>
-<p>为了讨论能够继续下去，我们需要严格限制这个话题中的“数学”一词的范围，只有先把这一点确定下来，我们之后的讨论才是有意义的。</p>
-<p>第一，数学不等于理性本身。数学只是理性体现的一种方式，一种人类创造的符号语言和认知世界的方式，不等价与理性本身。</p>
-<p>第二，我们在这里讨论的是，可以被形式化的数学。我们将讨论的范围严格限制在纯粹符号形式系统内部本身，不包含和现实世界物理实体或其他存在相关的部分。纯粹一词，指的是我们的符号形式系统是与外部物理世界不存在联系的系统。</p>
-<p>这个限制是合适的，因为当今世界，绝大部分的数学问题和证明体系，都可以转换到一个纯粹的符号形式系统中。只要我们能够搞清楚纯粹的符号形式系统，那么我们也就搞清楚了绝大部分数学本身。因此在下面，我会经常交换数学和纯粹符号系统这两个用语，但是二者本质上的在这里我想要讨论的，都是指纯粹符号系统。</p>
-<hr>
-<h3 id="观点一一切逻辑命题都是反复同义"><a class="header" href="#观点一一切逻辑命题都是反复同义">观点一：一切逻辑命题都是反复同义。</a></h3>
-<p>在一个纯粹的符号形式系统内部，不存在原本不存在的，被创造的东西。</p>
-<p>例如，当我们给出万有引力定律和基本的运动学定律，再加上初始的条件，我们可以得到行星的椭圆轨迹方程。但是“椭圆轨迹方程”不是通过推理创造出来的，因为，如果“椭圆轨迹方程”是需要被推理才能够创造的，我们可以由此出发得到“在牛顿没有推出这个结论之前，行星的轨迹是未知的”，这显然是荒谬的。</p>
-<p>在这个纯粹符号形式系统内部，当我们给定规则与初始条件之后，结论就已经在其中了，椭圆轨迹方程”是被我们发现的原本就隐含在其中的，而不是我们创造出来的。并且，<strong>通过反复同义创造出的其他命题是无穷无尽的，构成了一个无穷的、绝对正确且等价的命题集合。</strong></p>
-<hr>
-<h3 id="观点二反复同义只在系统内部成立对人的意义不成立"><a class="header" href="#观点二反复同义只在系统内部成立对人的意义不成立">观点二：反复同义只在系统内部成立，对人的意义不成立。</a></h3>
-<p>通过观点一，我们得出结论，数学只是绝对等价的交换，没有创造任何新的东西，那么为什么我们会觉得通过数学变换，我们得到了新知识？</p>
-<p>二者是不冲突的，因为反复同义的“义”是对于符号系统而言的，而对我们的“意义”是在符号系统之外的。</p>
-<p>我们认为是我们由于“推理”获得了新知识，那只是由于人类认知的局限性，而不是因为条件和结果在逻辑的天平上不再相等了。对于人而言，意义是相当复杂且诡异的，在这里我们必须把这里的“义”限制起来，不能把对人的意义和在符号系统内的意义混为一谈。</p>
-<hr>
-<h3 id="观点三数学是正确的因为数学推理是反复同义"><a class="header" href="#观点三数学是正确的因为数学推理是反复同义">观点三：数学是正确的，因为数学推理是反复同义。</a></h3>
-<p>由观点一和观点二，我们可以明白，推理和变换，只是一个绝对等价的符号游戏，而我们的结论，本质上只是条件与公理，在符号系统内部的另一种表现形式，对于符号形式系统而言，二者是同义的一件事。</p>
-<p>由此，我们可以顺利的得出我们对于其中一个问题的回答：为什么数学推理的结果，在现实世界里是正确的？</p>
-<p>因为数学的推理，本身只是一场绝对正确没有创造任何新东西的反复同义，既然结果和条件是同义的，那本就应该是正确的。</p>
-<p>这句话应该做何理解呢？我们可以这样理解这件事，这句话是在说，“万有引力定律 + 基本的运动学定律 + 初始的条件”和“行星轨迹遵循椭圆轨迹方程”二者本身就是一件事，数学只不过是把他从前者翻译成了后者，仅此而已，而不是数学的结果神奇的表现了现实世界的运行规律。实际上你也可以从后者反向推出万有引力定律，而且牛顿正是这样做的。</p>
-<hr>
-<p>然而，数学的很多推理不是反复同义的，因为数学中很多推理变成了单向的蕴含，例如由x=2推出x的平方是4,但是我们不能反推出来如果x的平方是4，那么x=2。这又是为什么呢？</p>
-<p>归根结底，这是由于我们不经意间主动的丢弃了信息，一旦我们丢弃了独立存在信息，那么推理就不再是完整的反复同义了。我们能够到到达的反复同义的集合，在这种情况下会因为信息的丢失而<strong>扩大</strong>。</p>
-<p>这是什么意思呢？让我们来仔细讨论一下这件事。</p>
-<p>如果我们一开始默认我们讨论范围在整数系中，x=2实际上<strong>不是一个原子命题</strong>，他实际上隐含了这么两个条件：x是正的且x的平方是4（实际上这里的这个性质，是-2和2共有的某种特性，是正负符号信息之外的运算性质，而不是这么具体的一个性质），二者不能推导出对方，说明二者是<strong>独立的</strong>，且反复同义集合由二者出发共同构成。</p>
-<p>我们人类在推理的过程中，丢弃了“x不是负的/x是正的”这个隐含的条件，而是只使用了另一个性质作为推理的出发点，因此推理前后二者不再是反复同义了，反复同义的集合在这一步推理中缩小了，就变为了蕴含关系。（或者换一个方面来看，我们其实从未使用过“x是正的”这个隐含的条件，如果丢弃掉这个原子命题，那么实际上整个流程仍然是反复同义的）。</p>
-<p>如果我们严格的来论证-2和2的区别，我们必须使用《实分析》中关于数字和运算的定义。在整数构造中，整数乘法定义为：
-<span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord mathnormal">a</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">b</span><span class="mclose">)]</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord mathnormal">c</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mclose">)]</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord mathnormal">a</span><span class="mord mathnormal">c</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">b</span><span class="mord mathnormal">d</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">  </span><span class="mord mathnormal">a</span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">b</span><span class="mord mathnormal">c</span><span class="mclose">)]</span></span></span></span></span>
-并且：
-<span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span></span></span></span>
-于是对于2的平方我们有：
-<span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">  2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">  0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">42</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span></span>
-对于-2的平方我们有：
-<span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">−</span><span class="mord">2</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">−</span><span class="mord">2</span><span class="mclose">)</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mclose">)]</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">  0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">  0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">4</span><span class="mopen">(</span><span class="mord">−</span><span class="mord">2</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">−</span><span class="mord">2</span><span class="mclose">)</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mclose">)]</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span></span>
-可以看到，二者之间存在一个我们在运算之中有没有用到的东西或者说没有起到作用的东西——<strong>代表元的分量位置</strong>。2的正部分是2，负部分是0，正部分为0，负部分为2。<strong>这个分量位置的意义，在形式差乘法中没有用到。</strong></p>
-<p>这就是我们所说的——“x不是负的/x是正的”这个独立的性质。</p>
-<p>我们也可以把分量位置的解释抹除掉，构造一个没有分量位置的符号系统，但那样我们就退化为了自然数系下的定义，一旦不存在所谓的正负符号，我们的推理就是可逆的了。**如果强行要在整数系内解决这个问题，那就必须把这条被我们丢弃的信息重新补充回来。**此外我们还可以得到一个附加结论，如果我们删除了多个条件，却仍然能从结论和其他条件出发完整倒推，那么删除的那些条件，必然存在冗余——他们之间存在反复同义。</p>
-<p>回到我们的论证上来，我们说，<strong>由于信息的丢失，反复同义集扩大了</strong>，为什么？因为条件是作为约束添加到命题推理中来的，我们由p⇒q得到的结论里，p 的范围更小，q的范围更大，<strong>倒推时，我们的变换变成了，从宽范围指向窄范围，导致了我们倒推的时候，有些命题无法再被映射回原来的反复同义集合。</strong></p>
-<hr>
-<p>再次运用我们的观点，举一个例子，x&gt;2是 x&gt;1的<strong>充分不必要条件</strong>，x&gt;1是 x&gt;2的<strong>必要不充分条件</strong>。在由x&gt;2推出x&gt;1这个过程中，我们的反复同义集合扩大了。x&gt;2允许的取值被 x&gt;1 允许的取值包含，所以 x&gt;1 比 x&gt;2 多出了一段 1&lt;<em>x</em>≤2 的可能。反过来，从 x&gt;1 不能缩回 x&gt;2，因为那段被丢掉的区分信息没有保留下来。</p>
-<p>注意，二者**一个体现了该命题与其他命题的共同特点，一个则于区分该命题与其他命题的不同点。**只是在这里我们没办法用肯定句来体现这个性质（例如在上一个句子里我们可以说“x是正的”），用否定的形式同样也可以体现这个性质（例如我们在上一个例子里说“x不是负的”，但是要注意的是否定的形式不是单独存在的，需要结合一个潜在命题“x在整数系”中，才能够得到结论“x是正的”）。</p>
-<p>一旦我们在推理的过程中丢失了二者其中的某个，那么我们的反复同义集合就会扩大，整个推理过程就不再可逆。</p>
-<h2 id="话题形式系统的诅咒"><a class="header" href="#话题形式系统的诅咒">话题：形式系统的诅咒</a></h2>
-<p>在上面，我们回答了问题“数学推理为什么是正确的”，而在接下来的话题中，让我们更进一步尝试回答另一个问题：“什么是数学能够表达的？什么是数学表达不了的？”</p>
-<hr>
-<h3 id="观点四纯粹符号形式系统内不存在时间因此数学没有预测未来"><a class="header" href="#观点四纯粹符号形式系统内不存在时间因此数学没有预测未来">观点四：纯粹符号形式系统内不存在时间，因此数学没有预测未来</a></h3>
-<p>纯粹符号系统的内部是不存在时间的，因为不存在时间，所以数学从来没有预测未来。</p>
-<p>如何理解这句话呢？让我们来看看，为什么我说纯粹符号系统里只有空间，没有时间。</p>
-<p>首先，符号本身就是空间的。当我们写下任何记号，这个记号只是一个纯粹的空间标记，没有任何纯粹符号系统含有“必须要过一秒之后下面这个定理才为真”或者“一秒之前那个命题才成立，现在为假”这种命题，符号推理是时间无关的，这也恰恰纯粹符号系统能够如此成功的原因。因为符号系统本身就无法表达时间这个概念，所以在任何时间下，这些符号变换也就永远都能成立，因为不成立的与时间相关的命题根本无法表示。</p>
-<p>你可能会说不对，那我们在数学推理里经常用到的t和t+1，还有编程里使用的<code>setTimeout</code>和<code>setInterval</code>呢？这些难道不是时间吗？</p>
-<p>但这实际上是一种假象，一种以空间换时间的技巧，而且这个技巧是有前提的。当我们写下<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8917em;vertical-align:-0.2083em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">X</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">t</span><span class="mbin mtight">+</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">X</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">t</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span>时，实际上我们并没有在描述任何时间，而且我也从来没有说过t是时间，他完全可以是马尔科夫链的状态转移指示，或者单纯的数组下标。实际上我甚至可以写成<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">Y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.07847em;">X</span><span class="mclose">)</span></span></span></span>，即使这样，他们的含义也不会发生变化，只是换了一种符号来表示而已。</p>
-<p>可以看到，我们在这里实际上根本就从来没有引入过时间这件事。<strong>是符号系统外部的人，觉得这是在描述时间，而不是符号本身拥有时间。在这种情况下，没有时间，自然也就没有因果，自然数学也就没有在预测未来了。</strong></p>
-<p>那我们编程里使用的<code>setTimeout</code>和<code>setInterval</code>呢？这总该是真正的时间吧？的确，这些函数的运作取决于系统时钟，而系统时钟来自于符合物理现实的晶振。可是这一切的前提是“晶振的速度和现实世界的速度是对应的”，这么说来一旦使用一个不同的晶振，或者模拟一个虚假的晶振，那么这里的“时间”就会发生变快或者变慢，甚至于将cpu时钟速度趋近于无穷大时，这个系统就会退化为一个纯粹符号系统，瞬间给出答案。</p>
-<p>可见这里的时间仍然是假的，不然我们又可以让未来提前发生了。那他真正的含义是什么呢？cpu时钟对应的空间为“执行代码的数量”，因此<code>setTimeout</code>实际上可以等价为“在执行完某些数量的代码之后，在反过来执行这些代码”。其仍然是一个以空间换时间的错觉。</p>
-<p>可时间在到底有什么用呢？为什么我们会觉得数学运算是在预测未来发生的事呢？</p>
-<p>在<strong>观点八</strong>中，我们将回过头来更加深刻的来思考这件事。现在让我们给出一个简短的结论：<strong>时间在这样的系统内部仍然不存在，对于外部的时间来说，其负责的只有渲染。在这种情况下，数学仍然还是没有预测未来。</strong></p>
-<hr>
-<h3 id="观点五纯粹符号形式系统无法靠自身扩大自己的反复同义集合"><a class="header" href="#观点五纯粹符号形式系统无法靠自身扩大自己的反复同义集合">观点五：纯粹符号形式系统无法靠自身扩大自己的反复同义集合。</a></h3>
-<p>这个观点由我们的观点一能够自然得到，一个纯粹符号系统从公理和条件出发，能够得到的反复同义集内的命题虽然有无穷多，但其整个范围终究是有限的，纯粹形式系统无法自己创造本不存在的在这个集合里的命题。在这种情况下，必然存在“命题为真但内部不可证”这样的命题。</p>
-<hr>
-<h3 id="观点六人类的理性是超越纯粹符号系统的因为人类可以承认未知公理或证明原来的公理"><a class="header" href="#观点六人类的理性是超越纯粹符号系统的因为人类可以承认未知公理或证明原来的公理">观点六：人类的理性是超越纯粹符号系统的，因为人类可以“承认未知公理”或“证明原来的公理”。</a></h3>
-<p>现实宇宙整体是一个反复同义的集合吗？或者说，现实宇宙能够变成一个纯粹的符号系统吗？显然不是的，因为现实宇宙存在真正的时间。我们的符号系统能够表达的，只是在时间不参与干扰变化时的那一小部分，这不是宇宙的整体。</p>
-<p>由观点五可以得到，人的理性，不是一个纯粹的符号系统，符号系统的极限也绝不是人类理性的极限，因为人的理性，似乎存在某种能够递归的在一个原本的形式系统之上进行扩大的能力。<strong>但这究竟是因为理性可以递归的认知扩大自己，还是因为现在的符号系统没有达到理性的上限呢？</strong></p>
-<p>这个问题是很值得思考的，因为最大的反复同义集合，本身就是现实物理宇宙的一部分，而人生活在物理宇宙中。如果理性是能够递归扩大自己的，那就代表了理性是无限的，后者则说明代表了理性是有限的，至少不会超越我们所存在的现实宇宙的这一部分。那么由此可以自然提出疑问：人类的理性能够认知宇宙中的一切事物吗？存在不可以被理性认知的事物吗？</p>
-<p>如果时间真正作为了变量参与了因果的形成，那么这样看来，得到结果的唯一方法只有——让这件事运行下去。如果是这样，那么所谓精确的预测未来，从理论上就是不可能的。进一步思考，如果理性能够像现在这样意识到“我做不到这件事”，是否已经说明理性就已经在更高的层次审视自身了呢？</p>
-<p>不对，意识到“我做不到”不代表我跳出了原来的层次，就像“本系统不能证明我”这句话，系统能说自己的局限，但并没有因此超越系统。</p>
-<p>这样看来至少我倾向于认为，理性不是无极限的，至少受制于宇宙底层最根本的一些定律的限制。</p>
-<h2 id="话题四位一体"><a class="header" href="#话题四位一体">话题：四位一体</a></h2>
-<h3 id="观点七自指是在符号系统内是反复同义的黑洞但在符号系统外不是"><a class="header" href="#观点七自指是在符号系统内是反复同义的黑洞但在符号系统外不是">观点七：自指是在符号系统内是反复同义的黑洞，但在符号系统外不是。</a></h3>
-<p>纯粹符号系统内部没有时间，只有一个静态的、平面的逻辑空间。当命题 A 指涉 A 自身时，它没有任何空间去缓冲这种循环。所有的信息在瞬间内卷，就像引力坍缩一样，退化为一个毫无信息的奇点。</p>
-<p>纯粹符号系统内部没有直接的、无中介的符号自指。任何试图在系统内直接写下“本句不可证”的尝试，都会导致符号的无限嵌套，无法在有限步骤内完成，变成艾舍尔的无穷嵌套的画作。我们想写“此句不可证”这个命题，可符号系统内部不含有不需要人类解释的代词，一旦我们想要不使用“此”这个需要符号系统外部解释的词语，就必须把这个词语替换成原本的句子，而整个句子又包含“此”，这样下去就会导致无穷无尽的嵌套。</p>
-<p>哥德尔句之所以能在系统内构造出来，是因为它用算术编码中介了自指，他找到了一种用符号系统间接来表达“此命题不可证明”中的“此”这个代词，避免了无穷嵌套的命题结构，可即使用编码绕过了无限嵌套，系统仍然会在某个点停住，产生了矛盾。</p>
-<p>在物理世界中，自指为什么能安然无恙地存在？<strong>因为物理实体拥有真实的时间。</strong> 神经元自己的突触环路，在当前时刻的 A 必须经过一段物理延迟，才能在下一个时刻作用于自身。<strong>时间把自指摊平在了不同的空间截面上，从而阻止了逻辑的瞬间坍缩。</strong></p>
-<p>然而，我在这里必须给自己留一个疑问，在这里的自指，还是符号世界中的自指吗？我倾向于认为**符号自指和物理反馈回路不是同一种自指，只是共享一个环形形状。**二者的含义某种意义上已经完全不同了。有理由认为自指是仅在符号世界中存在的，由于符号的缺陷创造出的怪物，而在现实世界中，我尚未发现这种结构。</p>
-<h3 id="观点八对于物理世界中可以被纯粹符号形式系统表达的部分时间在这里只负责渲染果而不负责推动果形成"><a class="header" href="#观点八对于物理世界中可以被纯粹符号形式系统表达的部分时间在这里只负责渲染果而不负责推动果形成">观点八：对于物理世界中可以被纯粹符号形式系统表达的部分，时间在这里只负责渲染果，而不负责推动果形成。</a></h3>
-<p>前面我们说到，计算机系统里，时间不影响因果，那因果到底是什么呢？</p>
-<p>关于这个结论，让我们先看看前辈大哲学家们是怎么看待的。</p>
-<p>亚里士多德是第一位系统探究因果关系的哲学家。他的四要完整解释一个事物，需要诉诸四种不同的原因。其中一种叫做“动力因”，含有是“是什么使它产生？”。这种宽泛的因果观统治了西方思想近两千年，直到近代科学兴起，才逐渐聚焦于“动力因”。</p>
-<p>苏格兰哲学家大卫·休谟认为因果，是一种心理习惯。当看到A就期待B时，这种期待感被我们误认为是一种客观的必然性，事件似乎是被联结的，但从未相连接。简而言之，某种意义上你甚至无法证明明天的太阳必定会升起，因为这只是一种经验上的认知，而非真正的逻辑真理。对于因果，休谟的回答是：没有理性证明，只有习惯和信念。</p>
-<p>康德说，我们确实无法从经验中证明因果必然性，但他拒绝接受因果只是一种主观习惯。他认为，因果性并非我们从经验中发现的规律，而是我们用来组织经验的先天形式。这意味着，我们之所以能经验到一个有客观先后秩序的世界（而非一堆混乱的感觉），恰恰是因为我们的大脑预先用因果这个框架去整理感官材料。因果律是我们理解客观经验世界的前提条件，而非其产物。在康德这里，因果从世界的规律变成了我们认识世界的法则。</p>
-<p>进入20世纪，哲学家们对因果的探讨更加五花八门了。伯特兰·罗素认为，因果概念是历史的遗物，应该从哲学和科学词汇中彻底清除。大卫·刘易斯。它将因果定义为一种反事实依赖关系。约翰·斯图尔特·密尔认为原因是一组先决条件，在此条件下，结果会无条件且不变地随之发生。</p>
-<hr>
-<p><strong>我认为，因果是一种物理实体之间或与时间之间的纠缠下，产生的复杂内在联系。</strong></p>
-<p>现代神经科学告诉我们，我们的大脑本身就是一个由因果塑造的产物。我们人类的DNA编码数据完全不可能容纳一个大脑如此庞大的拓扑结构信息，现代神经科学已经通过多种实验证明，DNA编码信息只保证了大脑的基础结构，在视觉剥夺和多种实验中已经指出，如果在幼年时期没有得到外界的正确刺激和反馈，那么这项神经功能就可能永久性的损坏。**从这种意义上而言，因果本身就已经作用于我们大脑结构的形成，因果不只是我们认识世界的法则，我们本身就是由因果参与构成的复杂产物之一。**就在这一方面来说，和康德观点颇有些相近，但并不是什么我们独特的某种认知结构导致了因果的出现，而是我们本身就是因果的产物之一。</p>
-<p>我们在这里说了两类发生纠缠的对象：另一些实体或者和时间。这就说明我们的世界的“因果”可以被分成两种——能被数学和纯粹符号系统表示的因果和时间参与的因果，而这些哲学家们的错误在于，没有正确的区分这两种因果。<strong>这两种因果的关键在于，时间到底有没有参与系统的演化。</strong></p>
-<p>类似于“太阳出来石头就热了”这样的因果是属于前者的，而不是属于后者，时间在这里只负责把“果”渲染出来，而我们的大脑形成的过程，属于后者。</p>
-<hr>
-<h3 id="观点九对于物理世界中可以被纯粹符号形式系统表达的部分是物理实体和空间实在推动了反复同义的选择"><a class="header" href="#观点九对于物理世界中可以被纯粹符号形式系统表达的部分是物理实体和空间实在推动了反复同义的选择">观点九：对于物理世界中可以被纯粹符号形式系统表达的部分，是物理实体和空间实在推动了反复同义的选择。</a></h3>
-<p>纯粹符号系统为什么可以描述物理世界中的一部分问题？**因为这部分问题本身就并不需要时间，外部的时间在这里也只负责渲染。**因此符号世界的渲染可以加速——程序可以通过提高CPU时钟而导致运行速度变快，但程序变快了或者渲染画面帧率提升了，并不意味着现实世界的时间流速变快或者未来提前发生了。</p>
-<p>那么，究竟是什么促使着我们不去选择那些毫无意义的反复同义，而是去选择那些真正符合我们认知的命题呢？</p>
-<p>从观点八出发，时间在纯粹符号系统内不参与推动结果的形成，那么一定是物质和空间本身推动了反复同义的选择，让我们从中选择符号我们需要的反复同义命题。</p>
-<p>我们在高中阶段会遇到过这样的物理题，当我们能算出正负两个满足条件的解时，或者内外两种情况的解时，为何我们会抛弃其中一种？因为这些解不符合物理世界规律，此即我们在观点八中说的第一种“<strong>因果</strong>”。纯粹符号系统内部不存在因果，因为因果在符号系统之外。</p>
-<h3 id="观点十不纯粹的符号形式系统具有在符号系统内无法解决的缺陷但在符号系统外不是"><a class="header" href="#观点十不纯粹的符号形式系统具有在符号系统内无法解决的缺陷但在符号系统外不是">观点十：不纯粹的符号形式系统，具有在符号系统内无法解决的缺陷，但在符号系统外不是。</a></h3>
-<p>一个运行在真实物理世界中的符号系统，必然要面对一个悖论：它的内部是纯符号的，但它必须依赖外部的物理硬件和真实时间。</p>
-<p>一旦多个纯粹符号系统试图在真实的物理时间上交互，比如分布式系统，它们就会发现一个根本问题——<strong>不存在全局的现在</strong>，因为符号系统内部本来就没有时间这个概念，一旦现实世界的时间强行介入了符号系统的入口，谁先谁后就无法在符号系统内部确定。</p>
-<p>为了对抗这种物理延迟和顺序缺失，不得不发明“锁”、“阻塞等待”、“逻辑时钟”、“共识协议”等机制，但这一切都只是打补丁。因为只要物理实体介入了时间，纯粹符号系统的绝对等价就被打破了，它不是符号系统内部能消除的缺陷，而是符号系统与物理时间交界处的必然产物。</p>
-<h3 id="观点十一自指时间实体因果四者是来自形式系统外的四位一体在物理世界具有深刻的内在联系"><a class="header" href="#观点十一自指时间实体因果四者是来自形式系统外的四位一体在物理世界具有深刻的内在联系">观点十一：自指、时间、实体、因果，四者是来自形式系统外的四位一体，在物理世界具有深刻的内在联系。</a></h3>
-<p>我们把话题收束到这四个概念上。</p>
-<p>纯粹的符号系统可以言说，但它必定是静态的、局部的。而物理实体的存在，打破了这种静态，引入了真实的时间，时间与物理实体的结合，让原本绝对的等价变换变成了有时间先后的因果推动，而正是因为有时间将因果摊开，自指才得以在空间中展开，不会瞬间坍缩为悖论。</p>
-<p>这四者——自指、时间、实体、因果——在纯粹的形式系统内部找不到安身之所，它们是一体的，它们都来自于系统外部那个活生生的、不可言说的物理宇宙。</p>
-<h3 id="观点十二连续时间因果的不可还原性与计算的不可约性"><a class="header" href="#观点十二连续时间因果的不可还原性与计算的不可约性">观点十二：连续时间因果的不可还原性与计算的不可约性</a></h3>
-<p><strong>什么时候可以用空间换时间的技巧？</strong></p>
-<p>在微积分中，时间被我们视为无穷小的离散dt并求和计算极限，所以我们可以用<strong>上一刻</strong>和<strong>下一刻</strong>的局部变化来推导，此时空间换时间是可行的。</p>
-<p>然而，当系统存在物理限制的延迟和环路反馈时，当前状态不再只与无穷小的上一刻有关，而是取决于<strong>过去且不与当前时刻临接的一整段时间窗口内的历史总和。</strong></p>
-<p>我们或许可以尝试将这段离散窗口给离散化来解决这个问题，但我们不得不解决两个棘手的困难。</p>
-<p>第一，在数学上，这变成了一个<strong>无穷维</strong>的函数空间问题，一个时间段拥有无限个时刻，我们或许试图用有限个离散变量去逼近无限维的连续演化，但这永远只是一种逼近，且由于不连续和相互影响的问题导致了问题变得极其复杂难以理解。</p>
-<p>第二，更棘手的是<strong>混沌与误差放大</strong>。如果我们把时间段离散化为n个变量去计算，必然存在截断误差。而存在这样时间回路的系统往往属于混沌系统，微小的误差会随着时间呈指数级放大。这意味着，<strong>离散化与逼近的路径在混沌系统面前彻底失效</strong>——没有任何有限的符号捷径可以代替系统本身的真实演化。</p>
-<p>如果你想要精确表达带有时间反馈的复杂因果，或许唯一的办法，就是<strong>让这个物理实体在真实的时间中自己跑下去</strong>？宇宙不需要用微积分去算自己，它只是在演化它自己。</p>
-<p>不过，图灵停机问题说，有些程序是无法只通过另一个程序仅通过逻辑分析看就能发现能否停止的，只能跑下去才知道结果。这里的“只能跑下去”指的是什么？<strong>显然这里存在一个混淆，这里的跑下去，并不是我们所说的真正物理“时间”，我们总是把他混淆为时间，是因为现实世界需要时间来真正的运行晶振，用步骤来形容这件事，要比时间更好。</strong></p>
-<h2 id="话题不可言说之物"><a class="header" href="#话题不可言说之物">话题：不可言说之物</a></h2>
-<p>如果用拉普拉斯妖来审视纯粹符号系统，我们会发现：在符号系统内部，拉普拉斯妖是存在的，因为一切都已经写在公理和逻辑等式里了</p>
-<p>但面对真实的时间与因果，我们的语言和符号就撞到了极限。自然语言比数学符号更有生命力，不是因为它包含了更多逻辑，而是因为<strong>说自然语言的人，本身就是被困在物理时间里、受制于因果循环的实体</strong>。我们之所以觉得自然语言更能传达情感或意图，是因为我们在用我们自己那带有时间延迟的物理大脑，去共鸣对方那带有时间延迟的大脑。</p>
-<p>**语言的边界，就是符号能描绘的静态空间的边界。**想要用符号精确表达时间与因果，就像你试图用手抓住一道光并让它改变方向——无论你握得多紧、抓得多快，都是徒劳的。因为光不属于力气的范畴，要改变光，你需要的是镜子。</p>
-<p>那么，纯粹的符号系统或许不行，但人类的理性是否可以认知那些有时间参与因果形成的事物？</p>
-<p>我倾向于认为可以，因为人类的大脑和身体本身，就是这一套时间因果的产物。<strong>但我们靠符号和语言是不够的，或许必须有真正让系统跑下去的耐心。</strong> 面对纯粹时间参与塑造的因果本身，符号和语言只能描述它的外壳，至于想要精确的描述它内在的演化本质，此处，我们暂时先只能沉默。</p>
-<div style="break-before: page; page-break-before: always;"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css">
-<h1 id="论苦难"><a class="header" href="#论苦难">论苦难</a></h1>
-<h2 id="话题痛苦与困难"><a class="header" href="#话题痛苦与困难">话题：痛苦与困难</a></h2>
-<p>在讨论教育经历或社会文化时，我们常能听到这类话：“不要歌颂苦难”、“痛苦无法被比较”、“人甚至无法与过去的自己共情”。这些话听起来极具人文关怀，似乎尊重了每个个体的独特体验。但我不知你是否和我一样，细细品味后，总觉得哪里不太对劲。</p>
-<p>今天，我想一层层剥开这些看似精妙的流行语，聊聊背后的本质——<strong>目的与手段</strong>，为这个议题厘清界限。</p>
-<hr>
-<p>要讨论这个问题，首先得给“苦难”下一个清晰的定义。可光是这第一步，就让人犯难。</p>
-<p><strong>痛苦是一种极其主观的情绪体验。</strong> 它几乎无法被定量刻画——不同的人面对同一件事，感受千差万别；即便同一个人，在不同的人生阶段，体验也截然不同。这种极度的主观性，恰恰成了“痛苦不可比较”、“无法与过去共情”等言论看似颠扑不破的根本原因。</p>
-<p>既然“主观感受”难以抓取，我们不妨换个思路，去找一个可以被定量分析与比较的客观对应物——<strong>困难</strong>。</p>
-<p>从本质上看，<strong>痛苦是人脑对困难产生的一种主观应激反应。</strong> 孩子买不到玩具时的哭闹、学生学业受阻时的颓丧、中年失业陷入窘境时的绝望……这些痛苦的根源，都是个体撞上了当前难以跨越的客观阻碍。</p>
-<p>**而困难，是完全可以被比较的。**它是一种脱离了主观意识而客观存在的现实阻碍：考取更高的分数，客观难度就是高于得到一个塑料玩具；在复杂的社会中立足并过上体面的生活，客观难度就是高于在学校里考一个高分。</p>
-<p>那么，回到最开始的问题：痛苦真的完全不能被比较吗？<strong>我的答案是：既可以，也不可以。</strong></p>
-<ul>
-<li><strong>为什么说可以比较？</strong> 随着人的能力增强、心智成熟，回看自己年少时的烦恼与痛苦，我们常常确实“无法共情”。但这绝非悲剧，恰恰相反，这说明你成长了。你站在更高的认知维度重新审视过去的自己，曾经天大的困难自然褪去了重量。从成长跨度的角度看，痛苦的轻重早已在认知迭代中得到了比较。</li>
-<li><strong>为什么说不可以比较？</strong> 当主观感受被强制横向对比时，人脑会立刻启动极端的自我防御机制——对潜意识而言，“拒绝被比较”远比“承认自己的痛苦不如别人沉重”要轻松得多。况且，强行横向比较痛苦，极易让人滑向比惨与苦难特权的怪圈。</li>
-</ul>
-<p>围绕这两点——**痛苦是主观的、困难是可以被比较的。**让我们来继续讨论一下，苦难，又是什么呢？</p>
-<h2 id="话题歌颂苦难"><a class="header" href="#话题歌颂苦难">话题：歌颂苦难</a></h2>
-<p>那苦难到底是什么？和痛苦与困难有什么区别？</p>
-<p><strong>苦难既不是纯粹的困难，也不是单纯的痛苦，而是二者在特定条件下的反应——它是“无法被合理化或超越的困难”与“持续消耗性的痛苦”的结合体。</strong></p>
-<p>就苦难的组成成分而言，这一点也不美好也不值得歌颂。看上去，苦难是由某种复杂的情绪与现实交织而成的庞大的人类负面集合体。</p>
-<p>这么看来，歌颂苦难的确应当是错误的，但是，人类就是喜欢从一个极端走向另一个令人讨厌的极端。</p>
-<hr>
-<p>我一向对当下舆论场中“歌颂苦难”这个词的频繁出现持保留态度。最大的原因在于：<strong>这个概念已经被严重泛化、滥用，甚至从一种反思性的批判工具，演变成了攻击一切正面价值与奋斗精神的武器。</strong></p>
-<p>不知从何时起，只要有人提及“故天将降大任于是人也，必先苦其心志”，或是鼓励一句“先苦后甜”，或者表扬某些模范的艰苦事迹，便会立刻被扣上“歌颂苦难”的帽子。更有甚者，将其定性为“面对无能为力的苦难时，奴性化的自我麻醉与精神胜利法”。</p>
-<p>这完全是对传统智慧与人类意志的曲解与偷换。</p>
-<p>无论翻开哪一本权威的教科书或经典释义，这些古训的内核从来不是“苦难是高尚的，所以你应该去受苦”，而是“当客观困难不可避免地降临时，人应当具备不退缩的韧性，在锤炼中完成自我重塑”。它的重点在于“<strong>人的超越性</strong>”，而非“<strong>苦难的合理性</strong>”。</p>
-<p>把“鼓励人们战胜困难”强行扭曲为“歌颂苦难本身”，看似是一种理智的觉醒，实则陷入了另一种更隐蔽的“自我麻醉”。通过将一切“对困难的克服”解构为“对苦难的麻木顺从”，人们便可以顺理成章地抹杀奋斗的价值，从而为自己在面对困难时的逃避与妥协，找到一套看似正义且无法被反驳的伦理借口。<strong>这并非真正的清醒，而是一种用“反苦难”包装起来的消极虚无。</strong></p>
-<p><strong>苦难只是客观困难产生的主观感受。从来没有人赞美苦难，人们赞美的一直都是在苦难中体现的人性赞歌。</strong></p>
-<h2 id="话题目的与手段"><a class="header" href="#话题目的与手段">话题：目的与手段</a></h2>
-<p>康德曾提出过一个著名的论断：“人是目的，而不是手段。”</p>
-<p>借用这个经典的框架，我也想给出我的终极结论：<strong>“苦难不是目的，甚至连手段都算不上——苦难，只是手段在特定人、地点与时间下，所挤压出的某种‘副产物’。”</strong></p>
-<p>既然是副产物，就意味着它具有极大的不确定性与主观性。</p>
-<p>同样一件事，在不同人眼中的体验天差地别。有人觉得钻研深奥的理论是极其枯燥且折磨的苦差，有人却在思维的驰骋中乐在其中。你无法将某种主观的折磨感作为通往成功的标准路径，因为受苦本身并不保证任何结果。</p>
-<p>就像在这个AI大模型飞速发展的时代，如果今天有人问我：<strong>当AI已经可以一键生成代码、完成绝大多数日常撰写时，你为什么还要坚持自己动手写最关键最核心的代码、一字字推敲文章？你是在故意追求困难、歌颂苦难吗？</strong></p>
-<p>我会明确地回答他：<strong>不，苦难绝非我的目的。</strong></p>
-<p><strong>并非所有让你感到折磨的事情都值得去做，盲目的自讨苦吃毫无意义；但反过来，任何真正具有开创性、能够带来本质提升的事，其过程必然伴随着极大的困难。</strong></p>
-<p>在这个过程中，为了战胜这些困难，我们必须付出专注、忍耐挫败、承受不确定性——由此，便很大程度是不可避免地会产生“痛苦”和“苦难”这种复杂的副产物。</p>
-<p>我坚持核心代码都要自己完成、坚持独立推敲思想，赞美的不是“写代码时眼睛酸痛、调试失败时的沮丧”，而是“在逻辑碰撞中锤炼思维、在克服阻碍后获得洞察”。</p>
-<p>苦难从来不是目的，也不该被当作手段。它是我们在向着目标攀登时，脚下偶尔落下的碎石。我们不必美化碎石，但更不必因为害怕碎石，而放弃整座山峰。</p>
-<div style="break-before: page; page-break-before: always;"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css">
-<h1 id="幸福论"><a class="header" href="#幸福论">幸福论</a></h1>
-<h2 id="前言-1"><a class="header" href="#前言-1">前言</a></h2>
-<p>什么是幸福论？广义上的幸福论指的是一种伦理学类型，与义务论、利己主义、情感主义等并列，主张行为的道德价值取决于它是否促进幸福，用更通俗的话来讲，幸福论是关于“什么才是幸福的？为什么要追求幸福？该怎样去追求幸福？”等种种问题的研究理论。</p>
-<p>但在这里我不想讨论那些死板又无趣的价值理论，关于种种这样宏观和头头是道的幸福理论已经足够多了；如果用一个微观个体的角度来看待这些问题呢？那又非常容易陷入某种“主观唯心主义”，所谓“只要我认为我是开心的那就是幸福”。</p>
-<p>因此，对这个问题的讨论实际上是颇有难度的，一旦把握不好宏观社会和微观个体之间的平衡，幸福论就很容易沦为某种“教条”或者“鸡汤”。</p>
-<p>在下面的讨论里，我会努力把握好微观个体与宏观社会之间的平衡，并阐述我所认为的人生幸福命题，尝试给出一个在现代社会具有指导意义的、可实践的现代人的幸福理论。</p>
-<h2 id="话题历史上的幸福论"><a class="header" href="#话题历史上的幸福论">话题：历史上的幸福论</a></h2>
-<p>关于幸福的讨论，在几千年的历史中就已经被反复咀嚼过了。</p>
-<p>幸福论并不像形而上学的部分或者科学的部分一样，由于其具有相当大的主观性，很难能够被认为是完全错误的理论并彻底摒弃，因此，哪怕千年前的幸福论到今天也仍有一番指导意义。在这里我会简明扼要的介绍一些历史上的重要人物和理念，方便我们之后更好的回过头来更好的认识自己。</p>
-<h3 id="古代幸福论"><a class="header" href="#古代幸福论">古代幸福论</a></h3>
-<p>古代幸福论以<strong>亚里士多德、犬儒派、怀疑派、伊壁鸠鲁派、斯多葛派</strong>为主要代表，让我们来快速介绍一下这些学派的主要观点。</p>
-<hr>
-<p>苏格拉底发明了“理性＝德性＝幸福”这个等式，亚里士多德某种意义上继承了苏格拉底的思想，在他的著作《尼各马可伦理学》中详细讨论了幸福论。他认为，人的善在于人之为人的功能（即理性活动）的卓越实现，因此幸福是“灵魂合乎德性的现实活动”，并且是自足的、因其自身而被追求的至高善。亚里士多德承认健康、朋友、资源是幸福的必要条件，这使幸福部分取决于运气；而值得称赞的幸福，似乎不应取决于运气。</p>
-<p>更通俗一些来讲，亚里士多德认为幸福就是合乎理性的生活、是一个生活的过程而不是结果。幸福是<strong>成为你所能成为的最好的自己</strong>。不管对于自己内在思想和知识的探索，还是对于友情、亲人、政治生活的维系，都是合乎德行的现实活动，都是善的一部分，而对这些事情所做的实践，就是幸福。</p>
-<p>亚里士多德的幸福是宽泛和宏观的，或者说，亚里士多德给的是一个有关于幸福的概念，而不是追求幸福的指导手册。 而且其认为“人的功能是理性活动”在近代科学里已经不再成立了。理性不只是人类的生物学特权，所以这条论证是站不住脚的。</p>
-<p>不过，这些瑕疵并不影响亚里士多德的幸福论对于后世产生的重大影响，一直到今天，他也仍然是研究幸福论的主要起点之一。</p>
-<hr>
-<p>亚历山大之后，城邦失去了政治自主，个人不再是参与立法的公民，而成了庞大帝国里的一个私人。这一时期的哲学研究也随之收缩，从研究“如何做一个好公民并发挥人的潜能”，转向了研究“一个人如何在这乱世中更好的生存”。</p>
-<p>这一时期诞生了四个门派：<strong>犬儒派、怀疑派、伊壁鸠鲁派、斯多葛派</strong>，其中斯多葛派对于后世的影响最大，怀疑派和我们要讨论的幸福论关系不是很大，我们主要把注意力放在其他三者身上。</p>
-<hr>
-<p>用一句话概括犬儒派，那就是“<strong>既然欲望是枷锁，那就把欲望减到零，于是没有人能夺走你任何东西</strong>”。“犬儒”的意思就是“像狗一样的生活”。</p>
-<p>用现代人的观点来看，这类似于印度的苦行僧，犬儒派认为德性是唯一的善，而且是自足的，主张人们要主动选择寒冷、饥饿、羞辱，以证明它们伤不到你。它把不可剥夺推到极端，代价是放弃一切社会性。</p>
-<hr>
-<p>用一句话概括伊壁鸠鲁派，那就是“<strong>快乐是唯一的善，但最大的快乐不是狂欢，而是身体无痛、心灵无扰，所以真正的秘诀是减少欲望，而不是增加享受</strong>”，而快乐之中最重要的是获得友谊，没有友谊就不会快乐。伊壁鸠鲁本人就备受疾病的折磨，他的生活简朴，但是他哪怕在最后濒临死亡时也仍然坦然面对，这也的确让人敬佩。</p>
-<hr>
-<p>斯多葛派分为早期、中期、晚期三个时段，而今天流传下来的主要是晚期的著作和与伦理学相关的内容。</p>
-<p>斯多葛派的主要观点是“<strong>德性是唯一的善，外物全是无关紧要，而德性就是合乎自然地运用理性。</strong>”乍一看这和亚里士多德好像非常相似，不过亚里士多德的幸福还包括了外物，但是斯多葛派则认为健康、财富、名声、生命都是无关紧要者。</p>
-<p>斯多葛派善于运用理性来说服自己，这可以描述为“<strong>对于不能掌控的事物就放手，只把自己的注意力放在自己能够完全掌控的事物（自己的意志）之上。</strong>”斯多葛派也不是简单的没有感情，他们所追求的是不存在病态和极端的情感，而不是放弃快乐与喜悦。</p>
-<p>不过有意思的是，斯多葛派是极端的决定论者，他们认为世界上的一切都已经被命运或者说上帝安排好了，但是在他们的主张里则强调自己的意志。这两者之间存在着不可调和的矛盾，因为如果一切都是已经被安排好的，那还有所谓的自我意志吗？</p>
-<h3 id="中世纪幸福论"><a class="header" href="#中世纪幸福论">中世纪幸福论</a></h3>
-<p>中世纪常被叫作黑暗时代，哲学史教科书也往往把它写成一片荒漠，至于这个说法到底合适不合适我们在这里就不做评判了。</p>
-<p>但是毋庸置疑的事实是，哲学在这个时代换了老板，<strong>它从城邦的公民教育，变成了神学的预备课程。</strong></p>
-<p>就幸福论而言，中世纪干的事情可以一句话概括：<strong>把幸福的兑现日期从“今生”推迟到了“死后”。</strong></p>
-<p>希腊人的幸福是这辈子就能挣到的东西——活得好、做得好，死的时候可以说“我这一生是幸福的”。中世纪把这件事改名为“至福”，并且认定它今生拿不到，理由是：“今生任何好东西都会失去”。</p>
-<p>这一时期的幸福论显然已经染上了宗教的色彩，不值得我们过多的讨论细节。不过，中世纪干成了一件希腊人没干成的事，它论证了“有限的东西不足以让人安息”。 这个论证后来被整个近代接管了过去，只是把地址从天上换成了人间，近代幸福论就是从这里发车的。</p>
-<h3 id="近现代幸福论"><a class="header" href="#近现代幸福论">近现代幸福论</a></h3>
-<p>近代幸福论干的事，是把中世纪存在天上那笔幸福取回来，然后为该怎么花这笔幸福争论了三百年，吵到最后分成两条路，一条说幸福就是唯一的标准，一条说幸福不能当标准。</p>
-<hr>
-<p>在这两条路成形之前，有一个人先把地基拆了。</p>
-<p>古典和中世纪都假定，存在一个终极的、人人共有的至善。霍布斯在《利维坦》里把这个前提锯掉了。他说幸福不是目的达到后的静止，而是欲望从一个对象推进到另一个对象的持续过程，人还有一种“得其一思其二、永无休止的权力欲，至死方休”。</p>
-<p>一句话概括就是：**幸福不是抵达，是一直往前跑，没有共同的至善，只有各人各自的欲望。**于是政治的任务不再是“让人变好”，而是“让人不至于互相残杀”。近代政治哲学和经济学那套语法，都是从这个改动开始的。</p>
-<p>有意思的是，和霍布斯同时代里，还存在着一个反例——斯宾诺莎。</p>
-<p>斯宾诺莎是一位个人德行极高的哲学家，被罗素称赞为“是伟大哲学家中人格最高尚、性情最温厚可亲的一位”。他也是一个极端的决定论者，他仍然保留了“至福”这个词，但把它彻底搬回了人间。</p>
-<p>斯宾诺莎的著作《伦理学》里写到，“<strong>至福不是德性的报酬，而是德性本身</strong>”。至福就是认识必然性之后的自由。换句话说，对于斯宾诺莎来说，<strong>幸福就是“意识到一切都是必然的，然后接受必然性”这件事本身。</strong></p>
-<hr>
-<p><strong>可如果幸福是人人都只追自己的欲望，那道德还剩什么呢？</strong></p>
-<p>整个 18 世纪上半叶的英国都在回答这个。他们想把做好人和过得好重新焊在一起。</p>
-<ul>
-<li>洛克先把善定义成“能引起快乐的东西”，于是问题是快乐论的；</li>
-<li>沙夫茨伯里说人天生有“公共感官”，作恶与不幸其实是同一件事；</li>
-<li>哈奇森提出“道德感官”，并在 1725 年第一次写下“最大多数人的最大幸福”。</li>
-</ul>
-<p>但是问题也很明显，<strong>这是乐观的假定，不是论证</strong>。只要有一个反例——好人受苦、坏人享福——整栋楼就吱吱作响。</p>
-<hr>
-<p>渐渐的，幸福论发生了变化，<strong>幸福开始被看作一个社会问题，而不只是个人的心态问题。</strong></p>
-<p>亚当·斯密在《道德情操论》里认为，我们追求财富其实是为了被看见，而富人最后会发现那些享受并不能带来幸福，这一段是消费主义批判的祖先。</p>
-<p>卢梭在《爱弥儿》里写到，幸福是能力与欲望的平衡。自然状态里欲望不超过能力，所以自足，社会让人欲望超过了能力，于是<strong>永远不幸</strong>。</p>
-<p>直到康德和边沁，这两位哲学家戏剧性的在同一个时代，做出了完全相反的工作，近代伦理学的完整布局，就是这两个人划出来的。</p>
-<p>康德把幸福从道德的根据挪到了道德的对象位置上。简而言之，康德认为你们都不对，<strong>道德不是“为了幸福才做”，幸福不是构建道德的材料，也不能当作衡量道德的标准，不过幸福可以作为与德性相称的幸福被保留。</strong></p>
-<p>边沁做的则是相反的，他把<strong>幸福变成可以加总的量，幸福就是衡量道德的标准</strong>。最大幸福原则 + 快乐计算法（强度、持续、确定性、远近、丰富性、纯度、广度）——从此幸福进入了立法、刑法、济贫法，即<strong>功利主义</strong>。</p>
-<p>可是，只靠量无法解释人的选择，于是后代哲学家密尔又加了质——快乐有质的差别，<strong>做不满足的苏格拉底胜过做满足的猪</strong>。但问题还是没解决，一件快乐和另一件快乐又怎么比较呢？密尔加了质，可质又不能度量，这个漏洞从边沁一直留到今天，仍然没有被补上。</p>
-<hr>
-<p>稍后，叔本华与黑格尔又对幸福论提出了不同的观点。</p>
-<p>叔本华在《作为意志和表象的世界》中写到，“<strong>人生在痛苦与无聊之间像钟摆一样来回摆荡。</strong>”欲望得不到满足，就会感受到痛苦，欲望得到了满足就又会很快的觉得无聊。</p>
-<p><strong>幸福是否定性的，只是痛苦的暂时缺席所带来的假象</strong>，所以追求幸福本身就是一个注定失败的项目。唯一短暂的能够这种摆荡的解药，就是发挥自己的精神才能，享受自己的内在财富。</p>
-<p>黑格尔说，“世界史不是幸福的土壤，幸福的时期在其中是空白的页。” 幸福属于市民社会的私人领域，不是历史的舞台——你的幸福是历史的燃料，<strong>你的幸福对于历史来说根本就不重要</strong>，这实在是过于残酷。</p>
-<hr>
-<p>尼采比他们更狠，而且狠的地方不一样。</p>
-<p>叔本华说幸福是假的，黑格尔说幸福不重要。尼采不否认幸福存在，他说的是：<strong>你们对幸福的理解太低了。</strong></p>
-<p><strong>尼采认为，幸福不是一种状态，是一次克服，遇到阻力、压过去、感到自己变强了——那一瞬间才叫幸福。所以幸福必然是有代价的、和痛苦绑在一起的，你把痛苦抽掉，幸福也就不存在了。</strong></p>
-<p>顺着这个标准，他还造了一个词来骂人：<strong>末人</strong>。末人是这样一群生物：他们放弃一切危险的、需要承受的东西，只求安全、舒适、无痛。他们说：“我们发明了幸福。”</p>
-<p>尼采在这里主要是抨击了功利主义，在尼采看来，功利主义所描述的定量的幸福，是家畜的舒适。边沁算得越精确，算出来的那个东西就越不像是人想要的。</p>
-<p>他进一步追问到，<strong>这一生若必须一模一样地重来无数次，你还愿意吗？</strong> 到这里，幸福论的底座都被拆掉了，问题从“如何得到幸福”变成了“追求幸福本身是否值得”。</p>
-<p><strong>不过尼采这套东西极其容易被人拿来当作教条，因为他把“痛苦”说成“变强的条件”，很容易被拿去要求别人忍受不该忍受的东西。</strong></p>
-<hr>
-<p>稍后，存在主义把尼采那一刀补完了。</p>
-<p>萨特说“存在先于本质”——人没有预先被给定的本质，人就是他自己将要成为的东西。这一句听上去是解放，其实是把整个幸福论传统的地基抽掉了。</p>
-<p>亚里士多德说“人有一个功能，幸福就是这功能的实现”，而萨特说根本没有这个功能。所以萨特本人给不出任何幸福论，他在《存在与虚无》结尾留下的判词是：“<strong>人是一种无用的激情。</strong>”</p>
-<p>加缪是那个在废墟上仍然要说可以的人。</p>
-<p>《西西弗神话》开篇就说，真正严肃的哲学问题只有一个——自杀。因为如果世界不说话、不给意义，活着还值不值得？加缪拒绝两条退路：肉体自杀和为逃避荒诞而跳向宗教的“哲学性自杀”。</p>
-<p>在加缪看来，跳向上帝和自杀是同一种认输。于是有了那句结论：“<strong>必须想象西西弗是幸福的。</strong>”西西弗的幸福不是他忘了石头会滚下来，而是他清清楚楚知道，仍然往下走。幸福在这里不再是境遇，而是态度，不是被给予，是被决定。“幸福并没有什么可耻的。”加缪的幸福极度具体：阳光、海水、身体、友谊、母亲。</p>
-<p>任何要你先鄙视此生才肯给你的幸福，都不要。</p>
-<h3 id="现代幸福论"><a class="header" href="#现代幸福论">现代幸福论</a></h3>
-<p>从近现代幸福论我们可以看到一个明显的转向，幸福论开始由个人的感受逐渐的转移到了人和社会的关系之上，融入了伦理学和心理学。</p>
-<p>在现代，20世纪末期和21世纪的伦理学家们把“什么是幸福”这个哲学问题，改造成了“怎么测量幸福”的科学问题。幸福论的主战场从哲学系搬到了心理系，但这只是一次方法论的改变，而不是一次思想的进步。</p>
-<p><strong>于是幸福变成了一张问卷，幸福变成了人际关系、幸福变成了政府的数值指标，追求幸福从个人权利变成了社会义务。</strong></p>
-<p>对此我实在是没有什么可以阐述的，这些测量方法和数据发现更多属于心理学上的科学知识，而非我们想要讨论的幸福论哲学，让我们就此略过。</p>
-<h2 id="话题生命哲学"><a class="header" href="#话题生命哲学">话题：生命哲学</a></h2>
-<p>顺着加缪，让我们继续往前走一步吧。</p>
-<p>加缪的《西西弗神话》一书中，西西弗被诸神惩罚，不断推石上山，最后石头滚落，在这样的循环中永无止境耗尽自己的一生，诸神认为没有比无用又无望的劳动更可怕的刑罚。</p>
-<p>但加缪的转折在西西弗下山的那一小段路——那是他唯一清醒的时刻。</p>
-<blockquote>
-<p>“他的命运属于他自己，他的岩石是他的东西。”
-“他比他自己的岩石更强大。”</p>
-</blockquote>
-<p>人类渴望幸福与意义，但这个冷酷的大自然和宇宙根本没有任何先天的意义。当巨石滚落，西西弗斯转身走向山脚的那一刻，他清醒地意识到这种无意义，但依然选择去推。向荒谬反抗赋予了他尊严。加缪因此写下名句：<em>“人们必须想象西西弗斯是快乐的。”</em></p>
-<p><strong>幸福和快乐，就是对荒谬世界的反抗。</strong></p>
-<p>这是一种很硬的骨气，硬得让人心疼。所以“必须想象西西弗是幸福的”这句话，真正的力量从来不在它证明了什么，而在于它是一道命令：不许低头。</p>
-<hr>
-<p>但是，就到此为止了吗？</p>
-<p>我们作为人，生活在人类社会上，就会受到各种人类社会规则和理念的制约。</p>
-<p>我们还需要劳动，需要维持一点体面，需要做个说得过去的好人，需要在同类中间有一个位置，需要在父母面前抬得起头，需要追求一些财富、地位和学识。这些都没什么错，从中获得幸福，一点也不可耻——那些说这些“都是虚的”的人，多半是已经拥有过它们的人。</p>
-<p>可它们经不起那个问题的拷问。</p>
-<p>不是“这一外在的都不值钱”，也不是“这一切不快乐”，而是在某个凌晨三点失眠忽然醒来的时刻，你盯着天花板，然后心里冒出来的那一句——这一切，究竟有什么意义？</p>
-<p>因为，**幸福来自于意义。**一个没有意义的人是不可能感到幸福的。</p>
-<p>而加缪的回答是，<strong>意义是反抗荒谬，所以幸福也来自于反抗这个荒谬的世界和人生</strong>，可我还要再追问一句：反抗，凭什么算数？</p>
-<p>如果反抗不需要理由，那它和一个人对着空屋子大喊大叫，有什么区别？喊完了，屋子还是空的。如果它需要理由，那这个理由只能来自“我自己赋予的意义”——而这，恰恰是加缪费尽力气想赶走的东西。</p>
-<p>所以在我看来，“反抗”这个答案，是把意义从前门赶了出去，又从后门偷偷请了回来，它只是把意义的来源从宇宙换成了人，却仍然跪在同一个问题面前，姿势没有变。</p>
-<hr>
-<p><strong>“没有比无用又无望的劳动更可怕的刑罚”</strong>——它真的成立吗？</p>
-<p>这句话里藏着人类最深的一种傲慢，而这种傲慢披着悲壮的外衣，所以很少有人去戳它。它的形状是这样的：我们把这个沉默的、从不打算开口的宇宙，硬拽到被告席上，逼它回答“这一切有什么意义”。</p>
-<p>它不回答，因为它根本不知道我们在说什么。于是我们宣布它冷酷、荒唐、不义，然后自己造一个答案，把这个答案称作尊严。</p>
-<p>可是宇宙从来没有答应过要给我们意义。</p>
-<p><strong>冷酷的不是世界，是那个非要求一个回答的我们。</strong> 我们把索求当成了权利，把沉默当成了拒绝，然后为自己所受的伤感到委屈。</p>
-<p>这是我全部想说的那件事。既然“这个冷酷的大自然和宇宙根本没有任何先天的意义”，为何又执拗的索要一个“意义”和“快乐”并赋予西西弗呢？这何尝又不是身为人类的傲慢，甚至将其置为一个残酷的处境并强行认为*“想象西西弗斯是快乐的”*。</p>
-<p>尝试用逻辑解释意义和幸福，这难道又不是一种<strong>智力在逻辑上对生命的傲慢</strong>吗？</p>
-<hr>
-<p>在身为社会的一分子之外，作为这颗蓝色星球上的一个生命，大多数人还忘记了，我们还拥有身为一个生命的本源动力。生命的成长也如同我所见到的这般，努力的生长，努力的汲取养分，努力的钻破土壤，努力的朝着阳光萌发——这不需要理由也不需要逻辑赋予的意义。</p>
-<p>身为一朵花，不管自己生存在缝隙里还是沃土中，都要努力的生长萌发并向阳而生，开出自己最美丽的花朵和果实。身为一个人，不管自己的出身贫穷或富有，都要努力的追求实现自身的成长与绽放，做到自己生命里最美好的成就。</p>
-<p>能奔跑的时候就努力的奔跑、能歌唱的时候就努力歌唱、能学习的时候就努力学习、能传递一点善意就传递下去、能被人认可的时候就努力绽放自己的光芒。</p>
-<p>没有一个人天生基因里就是自甘堕落和贪图享乐的，就如同没有一个种子是不想从土壤中萌发的，哪怕尽管有这样那样的不幸，在萌发和成长的过程中夭折，但生命从不后悔也绝不放弃，这就是生命的本源动力。</p>
-<hr>
-<p>那么，幸福是那些，天姿聪慧的人、财富充足的人、事业有成的人、外表美丽的人、成就功勋的人的人间特权吗？</p>
-<p>不，<strong>不全是</strong>这样的。</p>
-<p>那么，幸福是那些，不去想太多的人、坚守清贫的人、甘于平凡的人、外在丑陋但内心美丽的人、默默无闻的人的社会奖励吗？</p>
-<p>不，<strong>不全是</strong>这样的。</p>
-<p>那么，幸福是那些所谓的，善于与人相处的人、被所有人认可夸奖的人、生活充满朋友的人、与所有人与社会连接在一起的人的社交回报吗？</p>
-<p>不，<strong>也不全是</strong>这样的。</p>
-<p>那么，幸福是那些所谓的，不善交际的人、不在乎别人的看法的人、享受孤独的人、沉浸在自己的世界里的人的孤芳自赏吗？</p>
-<p>不，<strong>也不全是</strong>这样的。</p>
-<p>生命哲学告诉我们，这些都只是幸福的一部分。</p>
-<p><strong>幸福不是“我完成了什么目标”，而是“我在做让自己成长的事的时候，就已经在幸福了”。</strong></p>
-<p><strong>幸福不是“我比别人强/有钱/成功”，而是“我努力成长为了我能达到的样子”。</strong></p>
-<p><strong>幸福不是“想通了人生的意义”，而是“不再执拗于意义，尽情的生活下去”</strong></p>
-<p><strong>幸福不是“快乐与享受”，也不是“没有痛苦”。</strong></p>
-<p><strong>幸福是发挥我们作为一个生命本身的成长本能。</strong></p>
-<p><strong>叶有叶的生机，花有花的香气，树有树的雄伟，生命或许存在极限，但生命无高低之分。</strong></p>
-<p><strong>你是一株小草就努力伸展自己的枝叶，你是一朵小花就努力绽放自己的色彩，你是一棵大树就努力成长遮天蔽日。幸福就是你在做一件让自己“成长”起来的事，而且不需要跟任何人解释为什么。</strong></p>
-<p><strong>每一个人都要在这个世界中努力绽放自己的色彩，顺应你的生命力，去做你想去做的、认为你该做、获得成长的事，这就是你和我身为一个蓝色星球上的生命的，真正的幸福。</strong></p>
-<h2 id="补充生命哲学与叔本华和尼采的关系"><a class="header" href="#补充生命哲学与叔本华和尼采的关系">补充：生命哲学与叔本华和尼采的关系</a></h2>
-<p>在把生命哲学和这两位放在一起之前，得先把他们俩的关系说清楚——因为他们看上去是两个方向，其实是同一个人照的两张照片。</p>
-<p>叔本华的起点是一个很朴素、也很冷的观察：我们身上有一个东西，它永远在要。饿了要吃饭，饱了要别的；得到了就无聊，得不到就痛苦。他把这个东西叫作意志——它不听理性的劝，也不为任何目的服务，它只是盲目地要，要，要。</p>
-<p>于是人生就成了一个钟摆：在痛苦与无聊之间来回摆动。欲望没被满足的时候是痛苦；满足的那一瞬间是痛苦短暂地停止；可停止之后什么也没有发生，于是无聊。</p>
-<p>他说得很干脆：一切意欲都源于匮乏，也就是源于痛苦；而所谓的满足，从来不是别的，只是痛苦被取消了。</p>
-<p>他给的出路有三条，从低到高排：审美的沉思（在艺术里暂时忘掉自己）、同情（看见别人也苦，于是不那么孤独）、禁欲（干脆让意志饿死）。第三条最高，也最彻底——他不是要你活得更好，他是要你不再那么想活。</p>
-<p>尼采二十几岁读到叔本华，被震得整夜睡不着，说那是一面镜子，他在里面看见了自己。他一辈子都在感谢这个人，也一辈子都在跟他搏斗。因为他发现了一件事，这件事成了他全部哲学的转折点：叔本华想否定的那个“意志”，本身是逃不掉的。</p>
-<p>他在《论道德的谱系》里写下一句极狠的话，大意是——人宁肯要虚无，也不肯什么都不要。 意思是：连“我要舍弃一切欲望”这件事，本身也是一个欲望；连“我要否定生命”这件事，本身也是一种活法。所以禁欲并没有跳出意志，它只是换了一个姿势继续要。</p>
-<p>这就是一体两面的地方。</p>
-<hr>
-<p>叔本华和尼采站在同一个地基上：生命是一股盲目的、先于理性的力，理智只是它的工具，不是它的法官，宇宙不说话，没有先天意义，没有神意，没有报偿。</p>
-<p>他们面对同一个敌人：一切用理性和道德来审判生命的学说。</p>
-<p>而他们端出完全相反的药。</p>
-<p><strong>叔本华说，既然这股力让人苦，那就让它熄火。</strong></p>
-<p><strong>尼采说，既然这股力就是生命，那就让它烧得更旺。</strong></p>
-<p>叔本华否定意志，尼采超越意志。叔本华说你该安静，尼采说你该变成闪电。</p>
-<p><strong>他们是同一个哲学的白天和黑夜。</strong></p>
-<hr>
-<p>那生命哲学在哪儿？</p>
-<p>生命哲学和他们共享同一个地基，却站在第三个位置上。生命哲学不认为宇宙有先天意义，也不认为逻辑有资格审判生命。在这一点上，生命哲学站在他们中间，一步也没有退。</p>
-<p>和叔本华分开的地方，是一个符号。 他说痛苦是常态，幸福只是痛苦的间隙；生命哲学说生长是常态，痛苦只是生长的中断。我们争的不是事实，是谁是底色、谁是插进来的那个声音。疼痛会叫，会占满你全部的注意力，会让整个世界缩小成一个点；而幸福很安静，它在你身后，你回头它就躲开。所以痛苦赢得注意力，但它赢不了时间。</p>
-<p>和尼采分开的地方，要更深一层。</p>
-<p>尼采说，幸福就是“阻力被克服的感觉”。请注意这句话的结构——没有阻力，就没有那个感觉。所以在他那里，斗争不是意外，是前提，痛苦不是打断，是构成。他要你成为闪电，而闪电必须劈开什么才存在。</p>
-<p><strong>生命哲学的那株花不这样。</strong></p>
-<p>它没有敌人，它甚至不知道水泥是敌人，它只是朝着有光的那一边，一直伸。尼采的“上”是反重力，生命哲学的“上”是向光性——一个靠力量对抗，一个靠生命本能的趋向。</p>
-<p>所以尼采要人成为闪电，生命哲学想让你我成为花。</p>
-<p><strong>闪电更亮，花更香。</strong></p>
-<p>叔本华和尼采其实都是英雄。 一个英雄地放弃，一个英雄地肯定；两个人都站在悬崖边上，都要跟什么东西搏斗——跟意志，或者跟虚无，而生命哲学不想搏斗。</p>
-<p><strong>不需要熄灭这股生命力，也不需要把它烧成强大但转瞬即逝的闪电，只需要让它顺着自己的形状长成一棵参天大树。</strong></p>
-<p>这大概就是第三条路：不否弃，也不征服，只是生长。</p>
-<div style="break-before: page; page-break-before: always;"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css">
-<h1 id="基于进化学溯源与鸡蛋物化机制的完美剥蛋理论探讨兼论晨间好运机制与完美鸡蛋量化关系研究"><a class="header" href="#基于进化学溯源与鸡蛋物化机制的完美剥蛋理论探讨兼论晨间好运机制与完美鸡蛋量化关系研究">《基于进化学溯源与鸡蛋物化机制的完美剥蛋理论探讨——兼论晨间好运机制与完美鸡蛋量化关系研究》</a></h1>
+<h1 id="晨间好运机制与完美鸡蛋量化关系研究"><a class="header" href="#晨间好运机制与完美鸡蛋量化关系研究">《晨间好运机制与完美鸡蛋量化关系研究》</a></h1>
 <h2 id="1-摘要"><a class="header" href="#1-摘要">1 摘要</a></h2>
 <p>长久以来，早晨剥鸡蛋的完整度已被广泛认同为个体（主要是我自己）当日运势指数的强相关代用指标。然而，受限于蛋白与内膜之间未知的物理化学相互作用与学校不知名的煮蛋手法，研究者（还是我）常遭遇蛋白带壳撕裂现象，导致晨间好运心理坍塌。因此，本研究旨在通过详细的考察鸡类的物种起源、鸡蛋构造、煮鸡蛋中的物理化学反应等因素，建立一套完整的晨间煮剥鸡蛋理论体系，以应对学校阿姨的糟糕煮蛋手法并努力夺回属于研究者（就是我!）的一日好运。</p>
 <p><strong>关键词：运势指数、好运心理防御机制、煮剥鸡蛋理论</strong></p>
@@ -1615,6 +1302,336 @@ const IntList = List(i32); // 在编译期把 i32 类型传进去，直接生成
 <p>[11] Schultz, W. (1998). Predictive reward signal of dopamine neurons. <em>Journal of Neurophysiology</em>, 80(1), 1–27.</p>
 <p>[12] Luthans, F., Youssef, C. M., &amp; Avolio, B. J. (2007). <em>Psychological capital: Developing the human competitive edge</em>. Oxford University Press.</p>
 <div style="break-before: page; page-break-before: always;"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css">
+<h1 id="纯粹符号形式系统"><a class="header" href="#纯粹符号形式系统">纯粹符号形式系统</a></h1>
+<h2 id="0数学凭什么是对的"><a class="header" href="#0数学凭什么是对的">0数学凭什么是对的</a></h2>
+<p>本篇的目的是，建立一个自洽的，在纯粹的符号形式系统内部适用的体系（注意我这里限定的一个关键词语，纯粹的，在后面的文章中我将会解释什么是“纯粹的符号形式系统”），来解释下面这个问题：推理到底是在做什么？凭什么推理得到的结果在现实世界是对的？什么是数学能够表达的？什么是数学表达不了的？</p>
+<p>逻辑原子主义虽然已经是上个世纪的哲学体系，也有许多学说和假设已经在现代被扬弃，但其提供的研究符号与形式系统的工具是强力的。其中不乏有维特根斯坦这样的璀璨人物，虽然其在后期否定了自己前期在《逻辑哲学论》中的大部分理论，但并不意味着《逻辑哲学论》中的观点是错误的，只是对于现实世界和自然语言这样复杂的领域内，或许并不适用。而我们今天，就在纯粹符号形式系统，从《逻辑哲学论》其中的一句话开始，我们今天的讨论——一切逻辑命题都是反复同义。</p>
+<hr>
+<p>为了讨论能够继续下去，我们需要严格限制这个话题中的“数学”一词的范围，只有先把这一点确定下来，我们之后的讨论才是有意义的。</p>
+<p>第一，数学不等于理性本身。数学只是理性体现的一种方式，一种人类创造的符号语言和认知世界的方式，不等价与理性本身。</p>
+<p>第二，我们在这里讨论的是，可以被形式化的数学。我们将讨论的范围严格限制在纯粹符号形式系统内部本身，不包含和现实世界物理实体或其他存在相关的部分。纯粹一词，指的是我们的符号形式系统是与外部物理世界不存在联系的系统。</p>
+<p>这个限制是合适的，因为当今世界，绝大部分的数学问题和证明体系，都可以转换到一个纯粹的符号形式系统中。只要我们能够搞清楚纯粹的符号形式系统，那么我们也就搞清楚了绝大部分数学本身。因此在下面，我会经常交换数学和纯粹符号系统这两个用语，但是二者本质上的在这里我想要讨论的，都是指纯粹符号系统。</p>
+<hr>
+<h3 id="观点一一切逻辑命题都是反复同义"><a class="header" href="#观点一一切逻辑命题都是反复同义">观点一：一切逻辑命题都是反复同义。</a></h3>
+<p>在一个纯粹的符号形式系统内部，不存在原本不存在的，被创造的东西。</p>
+<p>例如，当我们给出万有引力定律和基本的运动学定律，再加上初始的条件，我们可以得到行星的椭圆轨迹方程。但是“椭圆轨迹方程”不是通过推理创造出来的，因为，如果“椭圆轨迹方程”是需要被推理才能够创造的，我们可以由此出发得到“在牛顿没有推出这个结论之前，行星的轨迹是未知的”，这显然是荒谬的。</p>
+<p>在这个纯粹符号形式系统内部，当我们给定规则与初始条件之后，结论就已经在其中了，椭圆轨迹方程”是被我们发现的原本就隐含在其中的，而不是我们创造出来的。并且，<strong>通过反复同义创造出的其他命题是无穷无尽的，构成了一个无穷的、绝对正确且等价的命题集合。</strong></p>
+<hr>
+<h3 id="观点二反复同义只在系统内部成立对人的意义不成立"><a class="header" href="#观点二反复同义只在系统内部成立对人的意义不成立">观点二：反复同义只在系统内部成立，对人的意义不成立。</a></h3>
+<p>通过观点一，我们得出结论，数学只是绝对等价的交换，没有创造任何新的东西，那么为什么我们会觉得通过数学变换，我们得到了新知识？</p>
+<p>二者是不冲突的，因为反复同义的“义”是对于符号系统而言的，而对我们的“意义”是在符号系统之外的。</p>
+<p>我们认为是我们由于“推理”获得了新知识，那只是由于人类认知的局限性，而不是因为条件和结果在逻辑的天平上不再相等了。对于人而言，意义是相当复杂且诡异的，在这里我们必须把这里的“义”限制起来，不能把对人的意义和在符号系统内的意义混为一谈。</p>
+<hr>
+<h3 id="观点三数学是正确的因为数学推理是反复同义"><a class="header" href="#观点三数学是正确的因为数学推理是反复同义">观点三：数学是正确的，因为数学推理是反复同义。</a></h3>
+<p>由观点一和观点二，我们可以明白，推理和变换，只是一个绝对等价的符号游戏，而我们的结论，本质上只是条件与公理，在符号系统内部的另一种表现形式，对于符号形式系统而言，二者是同义的一件事。</p>
+<p>由此，我们可以顺利的得出我们对于其中一个问题的回答：为什么数学推理的结果，在现实世界里是正确的？</p>
+<p>因为数学的推理，本身只是一场绝对正确没有创造任何新东西的反复同义，既然结果和条件是同义的，那本就应该是正确的。</p>
+<p>这句话应该做何理解呢？我们可以这样理解这件事，这句话是在说，“万有引力定律 + 基本的运动学定律 + 初始的条件”和“行星轨迹遵循椭圆轨迹方程”二者本身就是一件事，数学只不过是把他从前者翻译成了后者，仅此而已，而不是数学的结果神奇的表现了现实世界的运行规律。实际上你也可以从后者反向推出万有引力定律，而且牛顿正是这样做的。</p>
+<hr>
+<p>然而，数学的很多推理不是反复同义的，因为数学中很多推理变成了单向的蕴含，例如由x=2推出x的平方是4,但是我们不能反推出来如果x的平方是4，那么x=2。这又是为什么呢？</p>
+<p>归根结底，这是由于我们不经意间主动的丢弃了信息，一旦我们丢弃了独立存在信息，那么推理就不再是完整的反复同义了。我们能够到到达的反复同义的集合，在这种情况下会因为信息的丢失而<strong>扩大</strong>。</p>
+<p>这是什么意思呢？让我们来仔细讨论一下这件事。</p>
+<p>如果我们一开始默认我们讨论范围在整数系中，x=2实际上<strong>不是一个原子命题</strong>，他实际上隐含了这么两个条件：x是正的且x的平方是4（实际上这里的这个性质，是-2和2共有的某种特性，是正负符号信息之外的运算性质，而不是这么具体的一个性质），二者不能推导出对方，说明二者是<strong>独立的</strong>，且反复同义集合由二者出发共同构成。</p>
+<p>我们人类在推理的过程中，丢弃了“x不是负的/x是正的”这个隐含的条件，而是只使用了另一个性质作为推理的出发点，因此推理前后二者不再是反复同义了，反复同义的集合在这一步推理中缩小了，就变为了蕴含关系。（或者换一个方面来看，我们其实从未使用过“x是正的”这个隐含的条件，如果丢弃掉这个原子命题，那么实际上整个流程仍然是反复同义的）。</p>
+<p>如果我们严格的来论证-2和2的区别，我们必须使用《实分析》中关于数字和运算的定义。在整数构造中，整数乘法定义为：
+<span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord mathnormal">a</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">b</span><span class="mclose">)]</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord mathnormal">c</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mclose">)]</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord mathnormal">a</span><span class="mord mathnormal">c</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">b</span><span class="mord mathnormal">d</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">  </span><span class="mord mathnormal">a</span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">b</span><span class="mord mathnormal">c</span><span class="mclose">)]</span></span></span></span></span>
+并且：
+<span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span></span></span></span>
+于是对于2的平方我们有：
+<span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">  2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">  0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">42</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span></span>
+对于-2的平方我们有：
+<span class="katex-display"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">−</span><span class="mord">2</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">−</span><span class="mord">2</span><span class="mclose">)</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mclose">)]</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">  0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">  0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">4</span><span class="mopen">(</span><span class="mord">−</span><span class="mord">2</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">−</span><span class="mord">2</span><span class="mclose">)</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mclose">)]</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[(</span><span class="mord">4</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">0</span><span class="mclose">)]</span></span><span class="mspace newline"></span><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span></span>
+可以看到，二者之间存在一个我们在运算之中有没有用到的东西或者说没有起到作用的东西——<strong>代表元的分量位置</strong>。2的正部分是2，负部分是0，正部分为0，负部分为2。<strong>这个分量位置的意义，在形式差乘法中没有用到。</strong></p>
+<p>这就是我们所说的——“x不是负的/x是正的”这个独立的性质。</p>
+<p>我们也可以把分量位置的解释抹除掉，构造一个没有分量位置的符号系统，但那样我们就退化为了自然数系下的定义，一旦不存在所谓的正负符号，我们的推理就是可逆的了。**如果强行要在整数系内解决这个问题，那就必须把这条被我们丢弃的信息重新补充回来。**此外我们还可以得到一个附加结论，如果我们删除了多个条件，却仍然能从结论和其他条件出发完整倒推，那么删除的那些条件，必然存在冗余——他们之间存在反复同义。</p>
+<p>回到我们的论证上来，我们说，<strong>由于信息的丢失，反复同义集扩大了</strong>，为什么？因为条件是作为约束添加到命题推理中来的，我们由p⇒q得到的结论里，p 的范围更小，q的范围更大，<strong>倒推时，我们的变换变成了，从宽范围指向窄范围，导致了我们倒推的时候，有些命题无法再被映射回原来的反复同义集合。</strong></p>
+<hr>
+<p>再次运用我们的观点，举一个例子，x&gt;2是 x&gt;1的<strong>充分不必要条件</strong>，x&gt;1是 x&gt;2的<strong>必要不充分条件</strong>。在由x&gt;2推出x&gt;1这个过程中，我们的反复同义集合扩大了。x&gt;2允许的取值被 x&gt;1 允许的取值包含，所以 x&gt;1 比 x&gt;2 多出了一段 1&lt;<em>x</em>≤2 的可能。反过来，从 x&gt;1 不能缩回 x&gt;2，因为那段被丢掉的区分信息没有保留下来。</p>
+<p>注意，二者**一个体现了该命题与其他命题的共同特点，一个则于区分该命题与其他命题的不同点。**只是在这里我们没办法用肯定句来体现这个性质（例如在上一个句子里我们可以说“x是正的”），用否定的形式同样也可以体现这个性质（例如我们在上一个例子里说“x不是负的”，但是要注意的是否定的形式不是单独存在的，需要结合一个潜在命题“x在整数系”中，才能够得到结论“x是正的”）。</p>
+<p>一旦我们在推理的过程中丢失了二者其中的某个，那么我们的反复同义集合就会扩大，整个推理过程就不再可逆。</p>
+<h2 id="1-形式系统的诅咒"><a class="header" href="#1-形式系统的诅咒">1 形式系统的诅咒</a></h2>
+<p>在上面，我们回答了问题“数学推理为什么是正确的”，而在接下来的话题中，让我们更进一步尝试回答另一个问题：“什么是数学能够表达的？什么是数学表达不了的？”</p>
+<hr>
+<h3 id="观点四纯粹符号形式系统内不存在时间因此数学没有预测未来"><a class="header" href="#观点四纯粹符号形式系统内不存在时间因此数学没有预测未来">观点四：纯粹符号形式系统内不存在时间，因此数学没有预测未来</a></h3>
+<p>纯粹符号系统的内部是不存在时间的，因为不存在时间，所以数学从来没有预测未来。</p>
+<p>如何理解这句话呢？让我们来看看，为什么我说纯粹符号系统里只有空间，没有时间。</p>
+<p>首先，符号本身就是空间的。当我们写下任何记号，这个记号只是一个纯粹的空间标记，没有任何纯粹符号系统含有“必须要过一秒之后下面这个定理才为真”或者“一秒之前那个命题才成立，现在为假”这种命题，符号推理是时间无关的，这也恰恰纯粹符号系统能够如此成功的原因。因为符号系统本身就无法表达时间这个概念，所以在任何时间下，这些符号变换也就永远都能成立，因为不成立的与时间相关的命题根本无法表示。</p>
+<p>你可能会说不对，那我们在数学推理里经常用到的t和t+1，还有编程里使用的<code>setTimeout</code>和<code>setInterval</code>呢？这些难道不是时间吗？</p>
+<p>但这实际上是一种假象，一种以空间换时间的技巧，而且这个技巧是有前提的。当我们写下<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8917em;vertical-align:-0.2083em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">X</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">t</span><span class="mbin mtight">+</span><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2083em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">X</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.2806em;"><span style="top:-2.55em;margin-left:-0.0785em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">t</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span>时，实际上我们并没有在描述任何时间，而且我也从来没有说过t是时间，他完全可以是马尔科夫链的状态转移指示，或者单纯的数组下标。实际上我甚至可以写成<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">Y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.07847em;">X</span><span class="mclose">)</span></span></span></span>，即使这样，他们的含义也不会发生变化，只是换了一种符号来表示而已。</p>
+<p>可以看到，我们在这里实际上根本就从来没有引入过时间这件事。<strong>是符号系统外部的人，觉得这是在描述时间，而不是符号本身拥有时间。在这种情况下，没有时间，自然也就没有因果，自然数学也就没有在预测未来了。</strong></p>
+<p>那我们编程里使用的<code>setTimeout</code>和<code>setInterval</code>呢？这总该是真正的时间吧？的确，这些函数的运作取决于系统时钟，而系统时钟来自于符合物理现实的晶振。可是这一切的前提是“晶振的速度和现实世界的速度是对应的”，这么说来一旦使用一个不同的晶振，或者模拟一个虚假的晶振，那么这里的“时间”就会发生变快或者变慢，甚至于将cpu时钟速度趋近于无穷大时，这个系统就会退化为一个纯粹符号系统，瞬间给出答案。</p>
+<p>可见这里的时间仍然是假的，不然我们又可以让未来提前发生了。那他真正的含义是什么呢？cpu时钟对应的空间为“执行代码的数量”，因此<code>setTimeout</code>实际上可以等价为“在执行完某些数量的代码之后，在反过来执行这些代码”。其仍然是一个以空间换时间的错觉。</p>
+<p>可时间在到底有什么用呢？为什么我们会觉得数学运算是在预测未来发生的事呢？</p>
+<p>在<strong>观点八</strong>中，我们将回过头来更加深刻的来思考这件事。现在让我们给出一个简短的结论：<strong>时间在这样的系统内部仍然不存在，对于外部的时间来说，其负责的只有渲染。在这种情况下，数学仍然还是没有预测未来。</strong></p>
+<hr>
+<h3 id="观点五纯粹符号形式系统无法靠自身扩大自己的反复同义集合"><a class="header" href="#观点五纯粹符号形式系统无法靠自身扩大自己的反复同义集合">观点五：纯粹符号形式系统无法靠自身扩大自己的反复同义集合。</a></h3>
+<p>这个观点由我们的观点一能够自然得到，一个纯粹符号系统从公理和条件出发，能够得到的反复同义集内的命题虽然有无穷多，但其整个范围终究是有限的，纯粹形式系统无法自己创造本不存在的在这个集合里的命题。在这种情况下，必然存在“命题为真但内部不可证”这样的命题。</p>
+<hr>
+<h3 id="观点六人类的理性是超越纯粹符号系统的因为人类可以承认未知公理或证明原来的公理"><a class="header" href="#观点六人类的理性是超越纯粹符号系统的因为人类可以承认未知公理或证明原来的公理">观点六：人类的理性是超越纯粹符号系统的，因为人类可以“承认未知公理”或“证明原来的公理”。</a></h3>
+<p>现实宇宙整体是一个反复同义的集合吗？或者说，现实宇宙能够变成一个纯粹的符号系统吗？显然不是的，因为现实宇宙存在真正的时间。我们的符号系统能够表达的，只是在时间不参与干扰变化时的那一小部分，这不是宇宙的整体。</p>
+<p>由观点五可以得到，人的理性，不是一个纯粹的符号系统，符号系统的极限也绝不是人类理性的极限，因为人的理性，似乎存在某种能够递归的在一个原本的形式系统之上进行扩大的能力。<strong>但这究竟是因为理性可以递归的认知扩大自己，还是因为现在的符号系统没有达到理性的上限呢？</strong></p>
+<p>这个问题是很值得思考的，因为最大的反复同义集合，本身就是现实物理宇宙的一部分，而人生活在物理宇宙中。如果理性是能够递归扩大自己的，那就代表了理性是无限的，后者则说明代表了理性是有限的，至少不会超越我们所存在的现实宇宙的这一部分。那么由此可以自然提出疑问：人类的理性能够认知宇宙中的一切事物吗？存在不可以被理性认知的事物吗？</p>
+<p>如果时间真正作为了变量参与了因果的形成，那么这样看来，得到结果的唯一方法只有——让这件事运行下去。如果是这样，那么所谓精确的预测未来，从理论上就是不可能的。进一步思考，如果理性能够像现在这样意识到“我做不到这件事”，是否已经说明理性就已经在更高的层次审视自身了呢？</p>
+<p>不对，意识到“我做不到”不代表我跳出了原来的层次，就像“本系统不能证明我”这句话，系统能说自己的局限，但并没有因此超越系统。</p>
+<p>这样看来至少我倾向于认为，理性不是无极限的，至少受制于宇宙底层最根本的一些定律的限制。</p>
+<h2 id="2-四位一体"><a class="header" href="#2-四位一体">2 四位一体</a></h2>
+<h3 id="观点七自指是在符号系统内是反复同义的黑洞但在符号系统外不是"><a class="header" href="#观点七自指是在符号系统内是反复同义的黑洞但在符号系统外不是">观点七：自指是在符号系统内是反复同义的黑洞，但在符号系统外不是。</a></h3>
+<p>纯粹符号系统内部没有时间，只有一个静态的、平面的逻辑空间。当命题 A 指涉 A 自身时，它没有任何空间去缓冲这种循环。所有的信息在瞬间内卷，就像引力坍缩一样，退化为一个毫无信息的奇点。</p>
+<p>纯粹符号系统内部没有直接的、无中介的符号自指。任何试图在系统内直接写下“本句不可证”的尝试，都会导致符号的无限嵌套，无法在有限步骤内完成，变成艾舍尔的无穷嵌套的画作。我们想写“此句不可证”这个命题，可符号系统内部不含有不需要人类解释的代词，一旦我们想要不使用“此”这个需要符号系统外部解释的词语，就必须把这个词语替换成原本的句子，而整个句子又包含“此”，这样下去就会导致无穷无尽的嵌套。</p>
+<p>哥德尔句之所以能在系统内构造出来，是因为它用算术编码中介了自指，他找到了一种用符号系统间接来表达“此命题不可证明”中的“此”这个代词，避免了无穷嵌套的命题结构，可即使用编码绕过了无限嵌套，系统仍然会在某个点停住，产生了矛盾。</p>
+<p>在物理世界中，自指为什么能安然无恙地存在？<strong>因为物理实体拥有真实的时间。</strong> 神经元自己的突触环路，在当前时刻的 A 必须经过一段物理延迟，才能在下一个时刻作用于自身。<strong>时间把自指摊平在了不同的空间截面上，从而阻止了逻辑的瞬间坍缩。</strong></p>
+<p>然而，我在这里必须给自己留一个疑问，在这里的自指，还是符号世界中的自指吗？我倾向于认为**符号自指和物理反馈回路不是同一种自指，只是共享一个环形形状。**二者的含义某种意义上已经完全不同了。有理由认为自指是仅在符号世界中存在的，由于符号的缺陷创造出的怪物，而在现实世界中，我尚未发现这种结构。</p>
+<h3 id="观点八对于物理世界中可以被纯粹符号形式系统表达的部分时间在这里只负责渲染果而不负责推动果形成"><a class="header" href="#观点八对于物理世界中可以被纯粹符号形式系统表达的部分时间在这里只负责渲染果而不负责推动果形成">观点八：对于物理世界中可以被纯粹符号形式系统表达的部分，时间在这里只负责渲染果，而不负责推动果形成。</a></h3>
+<p>前面我们说到，计算机系统里，时间不影响因果，那因果到底是什么呢？</p>
+<p>关于这个结论，让我们先看看前辈大哲学家们是怎么看待的。</p>
+<p>亚里士多德是第一位系统探究因果关系的哲学家。他的四要完整解释一个事物，需要诉诸四种不同的原因。其中一种叫做“动力因”，含有是“是什么使它产生？”。这种宽泛的因果观统治了西方思想近两千年，直到近代科学兴起，才逐渐聚焦于“动力因”。</p>
+<p>苏格兰哲学家大卫·休谟认为因果，是一种心理习惯。当看到A就期待B时，这种期待感被我们误认为是一种客观的必然性，事件似乎是被联结的，但从未相连接。简而言之，某种意义上你甚至无法证明明天的太阳必定会升起，因为这只是一种经验上的认知，而非真正的逻辑真理。对于因果，休谟的回答是：没有理性证明，只有习惯和信念。</p>
+<p>康德说，我们确实无法从经验中证明因果必然性，但他拒绝接受因果只是一种主观习惯。他认为，因果性并非我们从经验中发现的规律，而是我们用来组织经验的先天形式。这意味着，我们之所以能经验到一个有客观先后秩序的世界（而非一堆混乱的感觉），恰恰是因为我们的大脑预先用因果这个框架去整理感官材料。因果律是我们理解客观经验世界的前提条件，而非其产物。在康德这里，因果从世界的规律变成了我们认识世界的法则。</p>
+<p>进入20世纪，哲学家们对因果的探讨更加五花八门了。伯特兰·罗素认为，因果概念是历史的遗物，应该从哲学和科学词汇中彻底清除。大卫·刘易斯。它将因果定义为一种反事实依赖关系。约翰·斯图尔特·密尔认为原因是一组先决条件，在此条件下，结果会无条件且不变地随之发生。</p>
+<hr>
+<p><strong>我认为，因果是一种物理实体之间或与时间之间的纠缠下，产生的复杂内在联系。</strong></p>
+<p>现代神经科学告诉我们，我们的大脑本身就是一个由因果塑造的产物。我们人类的DNA编码数据完全不可能容纳一个大脑如此庞大的拓扑结构信息，现代神经科学已经通过多种实验证明，DNA编码信息只保证了大脑的基础结构，在视觉剥夺和多种实验中已经指出，如果在幼年时期没有得到外界的正确刺激和反馈，那么这项神经功能就可能永久性的损坏。**从这种意义上而言，因果本身就已经作用于我们大脑结构的形成，因果不只是我们认识世界的法则，我们本身就是由因果参与构成的复杂产物之一。**就在这一方面来说，和康德观点颇有些相近，但并不是什么我们独特的某种认知结构导致了因果的出现，而是我们本身就是因果的产物之一。</p>
+<p>我们在这里说了两类发生纠缠的对象：另一些实体或者和时间。这就说明我们的世界的“因果”可以被分成两种——能被数学和纯粹符号系统表示的因果和时间参与的因果，而这些哲学家们的错误在于，没有正确的区分这两种因果。<strong>这两种因果的关键在于，时间到底有没有参与系统的演化。</strong></p>
+<p>类似于“太阳出来石头就热了”这样的因果是属于前者的，而不是属于后者，时间在这里只负责把“果”渲染出来，而我们的大脑形成的过程，属于后者。</p>
+<hr>
+<h3 id="观点九对于物理世界中可以被纯粹符号形式系统表达的部分是物理实体和空间实在推动了反复同义的选择"><a class="header" href="#观点九对于物理世界中可以被纯粹符号形式系统表达的部分是物理实体和空间实在推动了反复同义的选择">观点九：对于物理世界中可以被纯粹符号形式系统表达的部分，是物理实体和空间实在推动了反复同义的选择。</a></h3>
+<p>纯粹符号系统为什么可以描述物理世界中的一部分问题？**因为这部分问题本身就并不需要时间，外部的时间在这里也只负责渲染。**因此符号世界的渲染可以加速——程序可以通过提高CPU时钟而导致运行速度变快，但程序变快了或者渲染画面帧率提升了，并不意味着现实世界的时间流速变快或者未来提前发生了。</p>
+<p>那么，究竟是什么促使着我们不去选择那些毫无意义的反复同义，而是去选择那些真正符合我们认知的命题呢？</p>
+<p>从观点八出发，时间在纯粹符号系统内不参与推动结果的形成，那么一定是物质和空间本身推动了反复同义的选择，让我们从中选择符号我们需要的反复同义命题。</p>
+<p>我们在高中阶段会遇到过这样的物理题，当我们能算出正负两个满足条件的解时，或者内外两种情况的解时，为何我们会抛弃其中一种？因为这些解不符合物理世界规律，此即我们在观点八中说的第一种“<strong>因果</strong>”。纯粹符号系统内部不存在因果，因为因果在符号系统之外。</p>
+<h3 id="观点十不纯粹的符号形式系统具有在符号系统内无法解决的缺陷但在符号系统外不是"><a class="header" href="#观点十不纯粹的符号形式系统具有在符号系统内无法解决的缺陷但在符号系统外不是">观点十：不纯粹的符号形式系统，具有在符号系统内无法解决的缺陷，但在符号系统外不是。</a></h3>
+<p>一个运行在真实物理世界中的符号系统，必然要面对一个悖论：它的内部是纯符号的，但它必须依赖外部的物理硬件和真实时间。</p>
+<p>一旦多个纯粹符号系统试图在真实的物理时间上交互，比如分布式系统，它们就会发现一个根本问题——<strong>不存在全局的现在</strong>，因为符号系统内部本来就没有时间这个概念，一旦现实世界的时间强行介入了符号系统的入口，谁先谁后就无法在符号系统内部确定。</p>
+<p>为了对抗这种物理延迟和顺序缺失，不得不发明“锁”、“阻塞等待”、“逻辑时钟”、“共识协议”等机制，但这一切都只是打补丁。因为只要物理实体介入了时间，纯粹符号系统的绝对等价就被打破了，它不是符号系统内部能消除的缺陷，而是符号系统与物理时间交界处的必然产物。</p>
+<h3 id="观点十一自指时间实体因果四者是来自形式系统外的四位一体在物理世界具有深刻的内在联系"><a class="header" href="#观点十一自指时间实体因果四者是来自形式系统外的四位一体在物理世界具有深刻的内在联系">观点十一：自指、时间、实体、因果，四者是来自形式系统外的四位一体，在物理世界具有深刻的内在联系。</a></h3>
+<p>我们把话题收束到这四个概念上。</p>
+<p>纯粹的符号系统可以言说，但它必定是静态的、局部的。而物理实体的存在，打破了这种静态，引入了真实的时间，时间与物理实体的结合，让原本绝对的等价变换变成了有时间先后的因果推动，而正是因为有时间将因果摊开，自指才得以在空间中展开，不会瞬间坍缩为悖论。</p>
+<p>这四者——自指、时间、实体、因果——在纯粹的形式系统内部找不到安身之所，它们是一体的，它们都来自于系统外部那个活生生的、不可言说的物理宇宙。</p>
+<h3 id="观点十二连续时间因果的不可还原性与计算的不可约性"><a class="header" href="#观点十二连续时间因果的不可还原性与计算的不可约性">观点十二：连续时间因果的不可还原性与计算的不可约性</a></h3>
+<p><strong>什么时候可以用空间换时间的技巧？</strong></p>
+<p>在微积分中，时间被我们视为无穷小的离散dt并求和计算极限，所以我们可以用<strong>上一刻</strong>和<strong>下一刻</strong>的局部变化来推导，此时空间换时间是可行的。</p>
+<p>然而，当系统存在物理限制的延迟和环路反馈时，当前状态不再只与无穷小的上一刻有关，而是取决于<strong>过去且不与当前时刻临接的一整段时间窗口内的历史总和。</strong></p>
+<p>我们或许可以尝试将这段离散窗口给离散化来解决这个问题，但我们不得不解决两个棘手的困难。</p>
+<p>第一，在数学上，这变成了一个<strong>无穷维</strong>的函数空间问题，一个时间段拥有无限个时刻，我们或许试图用有限个离散变量去逼近无限维的连续演化，但这永远只是一种逼近，且由于不连续和相互影响的问题导致了问题变得极其复杂难以理解。</p>
+<p>第二，更棘手的是<strong>混沌与误差放大</strong>。如果我们把时间段离散化为n个变量去计算，必然存在截断误差。而存在这样时间回路的系统往往属于混沌系统，微小的误差会随着时间呈指数级放大。这意味着，<strong>离散化与逼近的路径在混沌系统面前彻底失效</strong>——没有任何有限的符号捷径可以代替系统本身的真实演化。</p>
+<p>如果你想要精确表达带有时间反馈的复杂因果，或许唯一的办法，就是<strong>让这个物理实体在真实的时间中自己跑下去</strong>？宇宙不需要用微积分去算自己，它只是在演化它自己。</p>
+<p>不过，图灵停机问题说，有些程序是无法只通过另一个程序仅通过逻辑分析看就能发现能否停止的，只能跑下去才知道结果。这里的“只能跑下去”指的是什么？<strong>显然这里存在一个混淆，这里的跑下去，并不是我们所说的真正物理“时间”，我们总是把他混淆为时间，是因为现实世界需要时间来真正的运行晶振，用步骤来形容这件事，要比时间更好。</strong></p>
+<h2 id="3-不可言说之物"><a class="header" href="#3-不可言说之物">3 不可言说之物</a></h2>
+<p>如果用拉普拉斯妖来审视纯粹符号系统，我们会发现：在符号系统内部，拉普拉斯妖是存在的，因为一切都已经写在公理和逻辑等式里了</p>
+<p>但面对真实的时间与因果，我们的语言和符号就撞到了极限。自然语言比数学符号更有生命力，不是因为它包含了更多逻辑，而是因为<strong>说自然语言的人，本身就是被困在物理时间里、受制于因果循环的实体</strong>。我们之所以觉得自然语言更能传达情感或意图，是因为我们在用我们自己那带有时间延迟的物理大脑，去共鸣对方那带有时间延迟的大脑。</p>
+<p>**语言的边界，就是符号能描绘的静态空间的边界。**想要用符号精确表达时间与因果，就像你试图用手抓住一道光并让它改变方向——无论你握得多紧、抓得多快，都是徒劳的。因为光不属于力气的范畴，要改变光，你需要的是镜子。</p>
+<p>那么，纯粹的符号系统或许不行，但人类的理性是否可以认知那些有时间参与因果形成的事物？</p>
+<p>我倾向于认为可以，因为人类的大脑和身体本身，就是这一套时间因果的产物。<strong>但我们靠符号和语言是不够的，或许必须有真正让系统跑下去的耐心。</strong> 面对纯粹时间参与塑造的因果本身，符号和语言只能描述它的外壳，至于想要精确的描述它内在的演化本质，此处，我们暂时先只能沉默。</p>
+<div style="break-before: page; page-break-before: always;"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css">
+<h1 id="论苦难"><a class="header" href="#论苦难">论苦难</a></h1>
+<h2 id="1-痛苦与困难"><a class="header" href="#1-痛苦与困难">1 痛苦与困难</a></h2>
+<p>在讨论教育经历或社会文化时，我们常能听到这类话：“不要歌颂苦难”、“痛苦无法被比较”、“人甚至无法与过去的自己共情”。这些话听起来极具人文关怀，似乎尊重了每个个体的独特体验。但我不知你是否和我一样，细细品味后，总觉得哪里不太对劲。</p>
+<p>今天，我想一层层剥开这些看似精妙的流行语，聊聊背后的本质——<strong>目的与手段</strong>，为这个议题厘清界限。</p>
+<hr>
+<p>要讨论这个问题，首先得给“苦难”下一个清晰的定义。可光是这第一步，就让人犯难。</p>
+<p><strong>痛苦是一种极其主观的情绪体验。</strong> 它几乎无法被定量刻画——不同的人面对同一件事，感受千差万别；即便同一个人，在不同的人生阶段，体验也截然不同。这种极度的主观性，恰恰成了“痛苦不可比较”、“无法与过去共情”等言论看似颠扑不破的根本原因。</p>
+<p>既然“主观感受”难以抓取，我们不妨换个思路，去找一个可以被定量分析与比较的客观对应物——<strong>困难</strong>。</p>
+<p>从本质上看，<strong>痛苦是人脑对困难产生的一种主观应激反应。</strong> 孩子买不到玩具时的哭闹、学生学业受阻时的颓丧、中年失业陷入窘境时的绝望……这些痛苦的根源，都是个体撞上了当前难以跨越的客观阻碍。</p>
+<p>**而困难，是完全可以被比较的。**它是一种脱离了主观意识而客观存在的现实阻碍：考取更高的分数，客观难度就是高于得到一个塑料玩具；在复杂的社会中立足并过上体面的生活，客观难度就是高于在学校里考一个高分。</p>
+<p>那么，回到最开始的问题：痛苦真的完全不能被比较吗？<strong>我的答案是：既可以，也不可以。</strong></p>
+<ul>
+<li><strong>为什么说可以比较？</strong> 随着人的能力增强、心智成熟，回看自己年少时的烦恼与痛苦，我们常常确实“无法共情”。但这绝非悲剧，恰恰相反，这说明你成长了。你站在更高的认知维度重新审视过去的自己，曾经天大的困难自然褪去了重量。从成长跨度的角度看，痛苦的轻重早已在认知迭代中得到了比较。</li>
+<li><strong>为什么说不可以比较？</strong> 当主观感受被强制横向对比时，人脑会立刻启动极端的自我防御机制——对潜意识而言，“拒绝被比较”远比“承认自己的痛苦不如别人沉重”要轻松得多。况且，强行横向比较痛苦，极易让人滑向比惨与苦难特权的怪圈。</li>
+</ul>
+<p>围绕这两点——**痛苦是主观的、困难是可以被比较的。**让我们来继续讨论一下，苦难，又是什么呢？</p>
+<h2 id="2-歌颂苦难"><a class="header" href="#2-歌颂苦难">2 歌颂苦难</a></h2>
+<p>那苦难到底是什么？和痛苦与困难有什么区别？</p>
+<p><strong>苦难既不是纯粹的困难，也不是单纯的痛苦，而是二者在特定条件下的反应——它是“无法被合理化或超越的困难”与“持续消耗性的痛苦”的结合体。</strong></p>
+<p>就苦难的组成成分而言，这一点也不美好也不值得歌颂。看上去，苦难是由某种复杂的情绪与现实交织而成的庞大的人类负面集合体。</p>
+<p>这么看来，歌颂苦难的确应当是错误的，但是，人类就是喜欢从一个极端走向另一个令人讨厌的极端。</p>
+<hr>
+<p>我一向对当下舆论场中“歌颂苦难”这个词的频繁出现持保留态度。最大的原因在于：<strong>这个概念已经被严重泛化、滥用，甚至从一种反思性的批判工具，演变成了攻击一切正面价值与奋斗精神的武器。</strong></p>
+<p>不知从何时起，只要有人提及“故天将降大任于是人也，必先苦其心志”，或是鼓励一句“先苦后甜”，或者表扬某些模范的艰苦事迹，便会立刻被扣上“歌颂苦难”的帽子。更有甚者，将其定性为“面对无能为力的苦难时，奴性化的自我麻醉与精神胜利法”。</p>
+<p>这完全是对传统智慧与人类意志的曲解与偷换。</p>
+<p>无论翻开哪一本权威的教科书或经典释义，这些古训的内核从来不是“苦难是高尚的，所以你应该去受苦”，而是“当客观困难不可避免地降临时，人应当具备不退缩的韧性，在锤炼中完成自我重塑”。它的重点在于“<strong>人的超越性</strong>”，而非“<strong>苦难的合理性</strong>”。</p>
+<p>把“鼓励人们战胜困难”强行扭曲为“歌颂苦难本身”，看似是一种理智的觉醒，实则陷入了另一种更隐蔽的“自我麻醉”。通过将一切“对困难的克服”解构为“对苦难的麻木顺从”，人们便可以顺理成章地抹杀奋斗的价值，从而为自己在面对困难时的逃避与妥协，找到一套看似正义且无法被反驳的伦理借口。<strong>这并非真正的清醒，而是一种用“反苦难”包装起来的消极虚无。</strong></p>
+<p><strong>苦难只是客观困难产生的主观感受。从来没有人赞美苦难，人们赞美的一直都是在苦难中体现的人性赞歌。</strong></p>
+<h2 id="3-目的与手段"><a class="header" href="#3-目的与手段">3 目的与手段</a></h2>
+<p>康德曾提出过一个著名的论断：“人是目的，而不是手段。”</p>
+<p>借用这个经典的框架，我也想给出我的终极结论：<strong>“苦难不是目的，甚至连手段都算不上——苦难，只是手段在特定人、地点与时间下，所挤压出的某种‘副产物’。”</strong></p>
+<p>既然是副产物，就意味着它具有极大的不确定性与主观性。</p>
+<p>同样一件事，在不同人眼中的体验天差地别。有人觉得钻研深奥的理论是极其枯燥且折磨的苦差，有人却在思维的驰骋中乐在其中。你无法将某种主观的折磨感作为通往成功的标准路径，因为受苦本身并不保证任何结果。</p>
+<p>就像在这个AI大模型飞速发展的时代，如果今天有人问我：<strong>当AI已经可以一键生成代码、完成绝大多数日常撰写时，你为什么还要坚持自己动手写最关键最核心的代码、一字字推敲文章？你是在故意追求困难、歌颂苦难吗？</strong></p>
+<p>我会明确地回答他：<strong>不，苦难绝非我的目的。</strong></p>
+<p><strong>并非所有让你感到折磨的事情都值得去做，盲目的自讨苦吃毫无意义；但反过来，任何真正具有开创性、能够带来本质提升的事，其过程必然伴随着极大的困难。</strong></p>
+<p>在这个过程中，为了战胜这些困难，我们必须付出专注、忍耐挫败、承受不确定性——由此，便很大程度是不可避免地会产生“痛苦”和“苦难”这种复杂的副产物。</p>
+<p>我坚持核心代码都要自己完成、坚持独立推敲思想，赞美的不是“写代码时眼睛酸痛、调试失败时的沮丧”，而是“在逻辑碰撞中锤炼思维、在克服阻碍后获得洞察”。</p>
+<p>苦难从来不是目的，也不该被当作手段。它是我们在向着目标攀登时，脚下偶尔落下的碎石。我们不必美化碎石，但更不必因为害怕碎石，而放弃整座山峰。</p>
+<div style="break-before: page; page-break-before: always;"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css">
+<h1 id="幸福论"><a class="header" href="#幸福论">幸福论</a></h1>
+<h2 id="0-前言"><a class="header" href="#0-前言">0 前言</a></h2>
+<p>什么是幸福论？广义上的幸福论指的是一种伦理学类型，与义务论、利己主义、情感主义等并列，主张行为的道德价值取决于它是否促进幸福，用更通俗的话来讲，幸福论是关于“什么才是幸福的？为什么要追求幸福？该怎样去追求幸福？”等种种问题的研究理论。</p>
+<p>但在这里我不想讨论那些死板又无趣的价值理论，关于种种这样宏观和头头是道的幸福理论已经足够多了；如果用一个微观个体的角度来看待这些问题呢？那又非常容易陷入某种“主观唯心主义”，所谓“只要我认为我是开心的那就是幸福”。</p>
+<p>因此，对这个问题的讨论实际上是颇有难度的，一旦把握不好宏观社会和微观个体之间的平衡，幸福论就很容易沦为某种“教条”或者“鸡汤”。</p>
+<p>在下面的讨论里，我会努力把握好微观个体与宏观社会之间的平衡，并阐述我所认为的人生幸福命题，尝试给出一个在现代社会具有指导意义的、可实践的现代人的幸福理论。</p>
+<h2 id="1-历史上的幸福论"><a class="header" href="#1-历史上的幸福论">1 历史上的幸福论</a></h2>
+<p>关于幸福的讨论，在几千年的历史中就已经被反复咀嚼过了。</p>
+<p>幸福论并不像形而上学的部分或者科学的部分一样，由于其具有相当大的主观性，很难能够被认为是完全错误的理论并彻底摒弃，因此，哪怕千年前的幸福论到今天也仍有一番指导意义。在这里我会简明扼要的介绍一些历史上的重要人物和理念，方便我们之后更好的回过头来更好的认识自己。</p>
+<h3 id="古代幸福论"><a class="header" href="#古代幸福论">古代幸福论</a></h3>
+<p>古代幸福论以<strong>亚里士多德、犬儒派、怀疑派、伊壁鸠鲁派、斯多葛派</strong>为主要代表，让我们来快速介绍一下这些学派的主要观点。</p>
+<hr>
+<p>苏格拉底发明了“理性＝德性＝幸福”这个等式，亚里士多德某种意义上继承了苏格拉底的思想，在他的著作《尼各马可伦理学》中详细讨论了幸福论。他认为，人的善在于人之为人的功能（即理性活动）的卓越实现，因此幸福是“灵魂合乎德性的现实活动”，并且是自足的、因其自身而被追求的至高善。亚里士多德承认健康、朋友、资源是幸福的必要条件，这使幸福部分取决于运气；而值得称赞的幸福，似乎不应取决于运气。</p>
+<p>更通俗一些来讲，亚里士多德认为幸福就是合乎理性的生活、是一个生活的过程而不是结果。幸福是<strong>成为你所能成为的最好的自己</strong>。不管对于自己内在思想和知识的探索，还是对于友情、亲人、政治生活的维系，都是合乎德行的现实活动，都是善的一部分，而对这些事情所做的实践，就是幸福。</p>
+<p>亚里士多德的幸福是宽泛和宏观的，或者说，亚里士多德给的是一个有关于幸福的概念，而不是追求幸福的指导手册。 而且其认为“人的功能是理性活动”在近代科学里已经不再成立了。理性不只是人类的生物学特权，所以这条论证是站不住脚的。</p>
+<p>不过，这些瑕疵并不影响亚里士多德的幸福论对于后世产生的重大影响，一直到今天，他也仍然是研究幸福论的主要起点之一。</p>
+<hr>
+<p>亚历山大之后，城邦失去了政治自主，个人不再是参与立法的公民，而成了庞大帝国里的一个私人。这一时期的哲学研究也随之收缩，从研究“如何做一个好公民并发挥人的潜能”，转向了研究“一个人如何在这乱世中更好的生存”。</p>
+<p>这一时期诞生了四个门派：<strong>犬儒派、怀疑派、伊壁鸠鲁派、斯多葛派</strong>，其中斯多葛派对于后世的影响最大，怀疑派和我们要讨论的幸福论关系不是很大，我们主要把注意力放在其他三者身上。</p>
+<hr>
+<p>用一句话概括犬儒派，那就是“<strong>既然欲望是枷锁，那就把欲望减到零，于是没有人能夺走你任何东西</strong>”。“犬儒”的意思就是“像狗一样的生活”。</p>
+<p>用现代人的观点来看，这类似于印度的苦行僧，犬儒派认为德性是唯一的善，而且是自足的，主张人们要主动选择寒冷、饥饿、羞辱，以证明它们伤不到你。它把不可剥夺推到极端，代价是放弃一切社会性。</p>
+<hr>
+<p>用一句话概括伊壁鸠鲁派，那就是“<strong>快乐是唯一的善，但最大的快乐不是狂欢，而是身体无痛、心灵无扰，所以真正的秘诀是减少欲望，而不是增加享受</strong>”，而快乐之中最重要的是获得友谊，没有友谊就不会快乐。伊壁鸠鲁本人就备受疾病的折磨，他的生活简朴，但是他哪怕在最后濒临死亡时也仍然坦然面对，这也的确让人敬佩。</p>
+<hr>
+<p>斯多葛派分为早期、中期、晚期三个时段，而今天流传下来的主要是晚期的著作和与伦理学相关的内容。</p>
+<p>斯多葛派的主要观点是“<strong>德性是唯一的善，外物全是无关紧要，而德性就是合乎自然地运用理性。</strong>”乍一看这和亚里士多德好像非常相似，不过亚里士多德的幸福还包括了外物，但是斯多葛派则认为健康、财富、名声、生命都是无关紧要者。</p>
+<p>斯多葛派善于运用理性来说服自己，这可以描述为“<strong>对于不能掌控的事物就放手，只把自己的注意力放在自己能够完全掌控的事物（自己的意志）之上。</strong>”斯多葛派也不是简单的没有感情，他们所追求的是不存在病态和极端的情感，而不是放弃快乐与喜悦。</p>
+<p>不过有意思的是，斯多葛派是极端的决定论者，他们认为世界上的一切都已经被命运或者说上帝安排好了，但是在他们的主张里则强调自己的意志。这两者之间存在着不可调和的矛盾，因为如果一切都是已经被安排好的，那还有所谓的自我意志吗？</p>
+<h3 id="中世纪幸福论"><a class="header" href="#中世纪幸福论">中世纪幸福论</a></h3>
+<p>中世纪常被叫作黑暗时代，哲学史教科书也往往把它写成一片荒漠，至于这个说法到底合适不合适我们在这里就不做评判了。</p>
+<p>但是毋庸置疑的事实是，哲学在这个时代换了老板，<strong>它从城邦的公民教育，变成了神学的预备课程。</strong></p>
+<p>就幸福论而言，中世纪干的事情可以一句话概括：<strong>把幸福的兑现日期从“今生”推迟到了“死后”。</strong></p>
+<p>希腊人的幸福是这辈子就能挣到的东西——活得好、做得好，死的时候可以说“我这一生是幸福的”。中世纪把这件事改名为“至福”，并且认定它今生拿不到，理由是：“今生任何好东西都会失去”。</p>
+<p>这一时期的幸福论显然已经染上了宗教的色彩，不值得我们过多的讨论细节。不过，中世纪干成了一件希腊人没干成的事，它论证了“有限的东西不足以让人安息”。 这个论证后来被整个近代接管了过去，只是把地址从天上换成了人间，近代幸福论就是从这里发车的。</p>
+<h3 id="近现代幸福论"><a class="header" href="#近现代幸福论">近现代幸福论</a></h3>
+<p>近代幸福论干的事，是把中世纪存在天上那笔幸福取回来，然后为该怎么花这笔幸福争论了三百年，吵到最后分成两条路，一条说幸福就是唯一的标准，一条说幸福不能当标准。</p>
+<hr>
+<p>在这两条路成形之前，有一个人先把地基拆了。</p>
+<p>古典和中世纪都假定，存在一个终极的、人人共有的至善。霍布斯在《利维坦》里把这个前提锯掉了。他说幸福不是目的达到后的静止，而是欲望从一个对象推进到另一个对象的持续过程，人还有一种“得其一思其二、永无休止的权力欲，至死方休”。</p>
+<p>一句话概括就是：**幸福不是抵达，是一直往前跑，没有共同的至善，只有各人各自的欲望。**于是政治的任务不再是“让人变好”，而是“让人不至于互相残杀”。近代政治哲学和经济学那套语法，都是从这个改动开始的。</p>
+<p>有意思的是，和霍布斯同时代里，还存在着一个反例——斯宾诺莎。</p>
+<p>斯宾诺莎是一位个人德行极高的哲学家，被罗素称赞为“是伟大哲学家中人格最高尚、性情最温厚可亲的一位”。他也是一个极端的决定论者，他仍然保留了“至福”这个词，但把它彻底搬回了人间。</p>
+<p>斯宾诺莎的著作《伦理学》里写到，“<strong>至福不是德性的报酬，而是德性本身</strong>”。至福就是认识必然性之后的自由。换句话说，对于斯宾诺莎来说，<strong>幸福就是“意识到一切都是必然的，然后接受必然性”这件事本身。</strong></p>
+<hr>
+<p><strong>可如果幸福是人人都只追自己的欲望，那道德还剩什么呢？</strong></p>
+<p>整个 18 世纪上半叶的英国都在回答这个。他们想把做好人和过得好重新焊在一起。</p>
+<ul>
+<li>洛克先把善定义成“能引起快乐的东西”，于是问题是快乐论的；</li>
+<li>沙夫茨伯里说人天生有“公共感官”，作恶与不幸其实是同一件事；</li>
+<li>哈奇森提出“道德感官”，并在 1725 年第一次写下“最大多数人的最大幸福”。</li>
+</ul>
+<p>但是问题也很明显，<strong>这是乐观的假定，不是论证</strong>。只要有一个反例——好人受苦、坏人享福——整栋楼就吱吱作响。</p>
+<hr>
+<p>渐渐的，幸福论发生了变化，<strong>幸福开始被看作一个社会问题，而不只是个人的心态问题。</strong></p>
+<p>亚当·斯密在《道德情操论》里认为，我们追求财富其实是为了被看见，而富人最后会发现那些享受并不能带来幸福，这一段是消费主义批判的祖先。</p>
+<p>卢梭在《爱弥儿》里写到，幸福是能力与欲望的平衡。自然状态里欲望不超过能力，所以自足，社会让人欲望超过了能力，于是<strong>永远不幸</strong>。</p>
+<p>直到康德和边沁，这两位哲学家戏剧性的在同一个时代，做出了完全相反的工作，近代伦理学的完整布局，就是这两个人划出来的。</p>
+<p>康德把幸福从道德的根据挪到了道德的对象位置上。简而言之，康德认为你们都不对，<strong>道德不是“为了幸福才做”，幸福不是构建道德的材料，也不能当作衡量道德的标准，不过幸福可以作为与德性相称的幸福被保留。</strong></p>
+<p>边沁做的则是相反的，他把<strong>幸福变成可以加总的量，幸福就是衡量道德的标准</strong>。最大幸福原则 + 快乐计算法（强度、持续、确定性、远近、丰富性、纯度、广度）——从此幸福进入了立法、刑法、济贫法，即<strong>功利主义</strong>。</p>
+<p>可是，只靠量无法解释人的选择，于是后代哲学家密尔又加了质——快乐有质的差别，<strong>做不满足的苏格拉底胜过做满足的猪</strong>。但问题还是没解决，一件快乐和另一件快乐又怎么比较呢？密尔加了质，可质又不能度量，这个漏洞从边沁一直留到今天，仍然没有被补上。</p>
+<hr>
+<p>稍后，叔本华与黑格尔又对幸福论提出了不同的观点。</p>
+<p>叔本华在《作为意志和表象的世界》中写到，“<strong>人生在痛苦与无聊之间像钟摆一样来回摆荡。</strong>”欲望得不到满足，就会感受到痛苦，欲望得到了满足就又会很快的觉得无聊。</p>
+<p><strong>幸福是否定性的，只是痛苦的暂时缺席所带来的假象</strong>，所以追求幸福本身就是一个注定失败的项目。唯一短暂的能够这种摆荡的解药，就是发挥自己的精神才能，享受自己的内在财富。</p>
+<p>黑格尔说，“世界史不是幸福的土壤，幸福的时期在其中是空白的页。” 幸福属于市民社会的私人领域，不是历史的舞台——你的幸福是历史的燃料，<strong>你的幸福对于历史来说根本就不重要</strong>，这实在是过于残酷。</p>
+<hr>
+<p>尼采比他们更狠，而且狠的地方不一样。</p>
+<p>叔本华说幸福是假的，黑格尔说幸福不重要。尼采不否认幸福存在，他说的是：<strong>你们对幸福的理解太低了。</strong></p>
+<p><strong>尼采认为，幸福不是一种状态，是一次克服，遇到阻力、压过去、感到自己变强了——那一瞬间才叫幸福。所以幸福必然是有代价的、和痛苦绑在一起的，你把痛苦抽掉，幸福也就不存在了。</strong></p>
+<p>顺着这个标准，他还造了一个词来骂人：<strong>末人</strong>。末人是这样一群生物：他们放弃一切危险的、需要承受的东西，只求安全、舒适、无痛。他们说：“我们发明了幸福。”</p>
+<p>尼采在这里主要是抨击了功利主义，在尼采看来，功利主义所描述的定量的幸福，是家畜的舒适。边沁算得越精确，算出来的那个东西就越不像是人想要的。</p>
+<p>他进一步追问到，<strong>这一生若必须一模一样地重来无数次，你还愿意吗？</strong> 到这里，幸福论的底座都被拆掉了，问题从“如何得到幸福”变成了“追求幸福本身是否值得”。</p>
+<p><strong>不过尼采这套东西极其容易被人拿来当作教条，因为他把“痛苦”说成“变强的条件”，很容易被拿去要求别人忍受不该忍受的东西。</strong></p>
+<hr>
+<p>稍后，存在主义把尼采那一刀补完了。</p>
+<p>萨特说“存在先于本质”——人没有预先被给定的本质，人就是他自己将要成为的东西。这一句听上去是解放，其实是把整个幸福论传统的地基抽掉了。</p>
+<p>亚里士多德说“人有一个功能，幸福就是这功能的实现”，而萨特说根本没有这个功能。所以萨特本人给不出任何幸福论，他在《存在与虚无》结尾留下的判词是：“<strong>人是一种无用的激情。</strong>”</p>
+<p>加缪是那个在废墟上仍然要说可以的人。</p>
+<p>《西西弗神话》开篇就说，真正严肃的哲学问题只有一个——自杀。因为如果世界不说话、不给意义，活着还值不值得？加缪拒绝两条退路：肉体自杀和为逃避荒诞而跳向宗教的“哲学性自杀”。</p>
+<p>在加缪看来，跳向上帝和自杀是同一种认输。于是有了那句结论：“<strong>必须想象西西弗是幸福的。</strong>”西西弗的幸福不是他忘了石头会滚下来，而是他清清楚楚知道，仍然往下走。幸福在这里不再是境遇，而是态度，不是被给予，是被决定。“幸福并没有什么可耻的。”加缪的幸福极度具体：阳光、海水、身体、友谊、母亲。</p>
+<p>任何要你先鄙视此生才肯给你的幸福，都不要。</p>
+<h3 id="现代幸福论"><a class="header" href="#现代幸福论">现代幸福论</a></h3>
+<p>从近现代幸福论我们可以看到一个明显的转向，幸福论开始由个人的感受逐渐的转移到了人和社会的关系之上，融入了伦理学和心理学。</p>
+<p>在现代，20世纪末期和21世纪的伦理学家们把“什么是幸福”这个哲学问题，改造成了“怎么测量幸福”的科学问题。幸福论的主战场从哲学系搬到了心理系，但这只是一次方法论的改变，而不是一次思想的进步。</p>
+<p><strong>于是幸福变成了一张问卷，幸福变成了人际关系、幸福变成了政府的数值指标，追求幸福从个人权利变成了社会义务。</strong></p>
+<p>对此我实在是没有什么可以阐述的，这些测量方法和数据发现更多属于心理学上的科学知识，而非我们想要讨论的幸福论哲学，让我们就此略过。</p>
+<h2 id="2-生命哲学"><a class="header" href="#2-生命哲学">2 生命哲学</a></h2>
+<p>顺着加缪，让我们继续往前走一步吧。</p>
+<p>加缪的《西西弗神话》一书中，西西弗被诸神惩罚，不断推石上山，最后石头滚落，在这样的循环中永无止境耗尽自己的一生，诸神认为没有比无用又无望的劳动更可怕的刑罚。</p>
+<p>但加缪的转折在西西弗下山的那一小段路——那是他唯一清醒的时刻。</p>
+<blockquote>
+<p>“他的命运属于他自己，他的岩石是他的东西。”
+“他比他自己的岩石更强大。”</p>
+</blockquote>
+<p>人类渴望幸福与意义，但这个冷酷的大自然和宇宙根本没有任何先天的意义。当巨石滚落，西西弗斯转身走向山脚的那一刻，他清醒地意识到这种无意义，但依然选择去推。向荒谬反抗赋予了他尊严。加缪因此写下名句：<em>“人们必须想象西西弗斯是快乐的。”</em></p>
+<p><strong>幸福和快乐，就是对荒谬世界的反抗。</strong></p>
+<p>这是一种很硬的骨气，硬得让人心疼。所以“必须想象西西弗是幸福的”这句话，真正的力量从来不在它证明了什么，而在于它是一道命令：不许低头。</p>
+<hr>
+<p>但是，就到此为止了吗？</p>
+<p>我们作为人，生活在人类社会上，就会受到各种人类社会规则和理念的制约。</p>
+<p>我们还需要劳动，需要维持一点体面，需要做个说得过去的好人，需要在同类中间有一个位置，需要在父母面前抬得起头，需要追求一些财富、地位和学识。这些都没什么错，从中获得幸福，一点也不可耻——那些说这些“都是虚的”的人，多半是已经拥有过它们的人。</p>
+<p>可它们经不起那个问题的拷问。</p>
+<p>不是“这一外在的都不值钱”，也不是“这一切不快乐”，而是在某个凌晨三点失眠忽然醒来的时刻，你盯着天花板，然后心里冒出来的那一句——这一切，究竟有什么意义？</p>
+<p>因为，**幸福来自于意义。**一个没有意义的人是不可能感到幸福的。</p>
+<p>而加缪的回答是，<strong>意义是反抗荒谬，所以幸福也来自于反抗这个荒谬的世界和人生</strong>，可我还要再追问一句：反抗，凭什么算数？</p>
+<p>如果反抗不需要理由，那它和一个人对着空屋子大喊大叫，有什么区别？喊完了，屋子还是空的。如果它需要理由，那这个理由只能来自“我自己赋予的意义”——而这，恰恰是加缪费尽力气想赶走的东西。</p>
+<p>所以在我看来，“反抗”这个答案，是把意义从前门赶了出去，又从后门偷偷请了回来，它只是把意义的来源从宇宙换成了人，却仍然跪在同一个问题面前，姿势没有变。</p>
+<hr>
+<p><strong>“没有比无用又无望的劳动更可怕的刑罚”</strong>——它真的成立吗？</p>
+<p>这句话里藏着人类最深的一种傲慢，而这种傲慢披着悲壮的外衣，所以很少有人去戳它。它的形状是这样的：我们把这个沉默的、从不打算开口的宇宙，硬拽到被告席上，逼它回答“这一切有什么意义”。</p>
+<p>它不回答，因为它根本不知道我们在说什么。于是我们宣布它冷酷、荒唐、不义，然后自己造一个答案，把这个答案称作尊严。</p>
+<p>可是宇宙从来没有答应过要给我们意义。</p>
+<p><strong>冷酷的不是世界，是那个非要求一个回答的我们。</strong> 我们把索求当成了权利，把沉默当成了拒绝，然后为自己所受的伤感到委屈。</p>
+<p>这是我全部想说的那件事。既然“这个冷酷的大自然和宇宙根本没有任何先天的意义”，为何又执拗的索要一个“意义”和“快乐”并赋予西西弗呢？这何尝又不是身为人类的傲慢，甚至将其置为一个残酷的处境并强行认为*“想象西西弗斯是快乐的”*。</p>
+<p>尝试用逻辑解释意义和幸福，这难道又不是一种<strong>智力在逻辑上对生命的傲慢</strong>吗？</p>
+<hr>
+<p>在身为社会的一分子之外，作为这颗蓝色星球上的一个生命，大多数人还忘记了，我们还拥有身为一个生命的本源动力。生命的成长也如同我所见到的这般，努力的生长，努力的汲取养分，努力的钻破土壤，努力的朝着阳光萌发——这不需要理由也不需要逻辑赋予的意义。</p>
+<p>身为一朵花，不管自己生存在缝隙里还是沃土中，都要努力的生长萌发并向阳而生，开出自己最美丽的花朵和果实。身为一个人，不管自己的出身贫穷或富有，都要努力的追求实现自身的成长与绽放，做到自己生命里最美好的成就。</p>
+<p>能奔跑的时候就努力的奔跑、能歌唱的时候就努力歌唱、能学习的时候就努力学习、能传递一点善意就传递下去、能被人认可的时候就努力绽放自己的光芒。</p>
+<p>没有一个人天生基因里就是自甘堕落和贪图享乐的，就如同没有一个种子是不想从土壤中萌发的，哪怕尽管有这样那样的不幸，在萌发和成长的过程中因为环境而夭折，但生命本身从不后悔也绝不放弃，这就是生命的本源动力。</p>
+<hr>
+<p>那么，幸福是那些，天姿聪慧的人、财富充足的人、事业有成的人、外表美丽的人、成就功勋的人的人间特权吗？</p>
+<p>不，<strong>不全是</strong>这样的。</p>
+<p>那么，幸福是那些，不去想太多的人、坚守清贫的人、甘于平凡的人、外在丑陋但内心美丽的人、默默无闻的人的社会奖励吗？</p>
+<p>不，<strong>不全是</strong>这样的。</p>
+<p>那么，幸福是那些所谓的，善于与人相处的人、被所有人认可夸奖的人、生活充满朋友的人、与所有人与社会连接在一起的人的社交回报吗？</p>
+<p>不，<strong>也不全是</strong>这样的。</p>
+<p>那么，幸福是那些所谓的，不善交际的人、不在乎别人的看法的人、享受孤独的人、沉浸在自己的世界里的人的孤芳自赏吗？</p>
+<p>不，<strong>也不全是</strong>这样的。</p>
+<p>生命哲学告诉我们，这些都只是幸福的一部分。</p>
+<p><strong>幸福不是“我完成了什么目标”，而是“我在做让自己成长的事的时候，就已经在幸福了”。</strong></p>
+<p><strong>幸福不是“我比别人强/有钱/成功”，而是“我努力成长为了我能达到的样子”。</strong></p>
+<p><strong>幸福不是“想通了人生的意义”，而是“不再执拗于意义，尽情的生活下去”</strong></p>
+<p><strong>幸福不是“快乐与享受”，也不是“没有痛苦”。</strong></p>
+<p><strong>幸福是发挥我们作为一个生命本身的成长本能。</strong></p>
+<p><strong>叶有叶的生机，花有花的香气，树有树的雄伟，生命和个体或许存在极限，但生命无高低之分。</strong></p>
+<p><strong>你是一株小草就努力伸展自己的枝叶，你是一朵小花就努力绽放自己的色彩，你是一棵大树就努力成长遮天蔽日。幸福就是你在做一件让自己“成长”起来的事，而且不需要跟任何人解释为什么。</strong></p>
+<p><strong>每一个人都要在这个世界中努力绽放自己的色彩，顺应你的生命力，去做你想去做的、认为你该做、获得成长的事，这就是你和我身为一个蓝色星球上的生命的，真正的幸福。</strong></p>
+<h2 id="3-生命哲学与叔本华和尼采的关系"><a class="header" href="#3-生命哲学与叔本华和尼采的关系">3 生命哲学与叔本华和尼采的关系</a></h2>
+<p>在把生命哲学和这两位放在一起之前，得先把他们俩的关系说清楚——因为他们看上去是两个方向，其实是同一个人照的两张照片。</p>
+<p>叔本华的起点是一个很朴素、也很冷的观察：我们身上有一个东西，它永远在要。饿了要吃饭，饱了要别的；得到了就无聊，得不到就痛苦。他把这个东西叫作意志——它不听理性的劝，也不为任何目的服务，它只是盲目地要，要，要。</p>
+<p>于是人生就成了一个钟摆：在痛苦与无聊之间来回摆动。欲望没被满足的时候是痛苦；满足的那一瞬间是痛苦短暂地停止；可停止之后什么也没有发生，于是无聊。</p>
+<p>他说得很干脆：一切意欲都源于匮乏，也就是源于痛苦；而所谓的满足，从来不是别的，只是痛苦被取消了。</p>
+<p>他给的出路有三条，从低到高排：审美的沉思（在艺术里暂时忘掉自己）、同情（看见别人也苦，于是不那么孤独）、禁欲（干脆让意志饿死）。第三条最高，也最彻底——他不是要你活得更好，他是要你不再那么想活。</p>
+<p>尼采二十几岁读到叔本华，被震得整夜睡不着，说那是一面镜子，他在里面看见了自己。他一辈子都在感谢这个人，也一辈子都在跟他搏斗。因为他发现了一件事，这件事成了他全部哲学的转折点：叔本华想否定的那个“意志”，本身是逃不掉的。</p>
+<p>他在《论道德的谱系》里写下一句极狠的话，大意是——人宁肯要虚无，也不肯什么都不要。 意思是：连“我要舍弃一切欲望”这件事，本身也是一个欲望；连“我要否定生命”这件事，本身也是一种活法。所以禁欲并没有跳出意志，它只是换了一个姿势继续要。</p>
+<p>这就是一体两面的地方。</p>
+<hr>
+<p>叔本华和尼采站在同一个地基上：生命是一股盲目的、先于理性的力，理智只是它的工具，不是它的法官，宇宙不说话，没有先天意义，没有神意，没有报偿。</p>
+<p>他们面对同一个敌人：一切用理性和道德来审判生命的学说。</p>
+<p>而他们端出完全相反的药。</p>
+<p><strong>叔本华说，既然这股力让人苦，那就让它熄火。</strong></p>
+<p><strong>尼采说，既然这股力就是生命，那就让它烧得更旺。</strong></p>
+<p>叔本华否定意志，尼采超越意志。叔本华说你该安静，尼采说你该变成闪电。</p>
+<p><strong>他们是同一个哲学的白天和黑夜。</strong></p>
+<hr>
+<p>那生命哲学在哪儿？</p>
+<p>生命哲学和他们共享同一个地基，却站在第三个位置上。生命哲学不认为宇宙有先天意义，也不认为逻辑有资格审判生命。在这一点上，生命哲学站在他们中间，一步也没有退。</p>
+<p>和叔本华分开的地方，是一个符号。 他说痛苦是常态，幸福只是痛苦的间隙；生命哲学说生长是常态，痛苦只是生长的中断。我们争的不是事实，是谁是底色、谁是插进来的那个声音。疼痛会叫，会占满你全部的注意力，会让整个世界缩小成一个点；而幸福很安静，它在你身后，你回头它就躲开。所以痛苦赢得注意力，但它赢不了时间。</p>
+<p>和尼采分开的地方，要更深一层。</p>
+<p>尼采说，幸福就是“阻力被克服的感觉”。请注意这句话的结构——没有阻力，就没有那个感觉。所以在他那里，斗争不是意外，是前提，痛苦不是打断，是构成。他要你成为闪电，而闪电必须劈开什么才存在。</p>
+<p>**生命哲学的那株花不这样。**它没有敌人，它甚至不知道水泥是敌人，它只是朝着有光的那一边，一直伸。尼采的“上”是反重力，生命哲学的“上”是向光性——一个靠力量对抗，一个靠生命本能的趋向。</p>
+<p>所以尼采要人成为闪电，生命哲学想让你我成为花。</p>
+<p><strong>闪电更亮，花更香。</strong></p>
+<p>叔本华和尼采其实都是英雄。 一个英雄地放弃，一个英雄地肯定；两个人都站在悬崖边上，都要跟什么东西搏斗——跟意志，或者跟虚无，而生命哲学不想搏斗。</p>
+<p><strong>不需要熄灭这股生命力，也不需要把它烧成强大但转瞬即逝的闪电，只需要让它顺着自己的形状长成一棵参天大树。</strong></p>
+<p>这大概就是第三条路：不否弃，也不征服，只是生长。</p>
+<div style="break-before: page; page-break-before: always;"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css">
 <h1 id="雨夜杂谈-2026年10月3日"><a class="header" href="#雨夜杂谈-2026年10月3日">雨夜杂谈-2026年10月3日</a></h1>
 <p>从10月1号开始，气温就突然下降了很多，这几天都只有十几度，今天，下了一整天的雨。</p>
 <p>不知怎么的，今天有点什么都不想做，就这样一直发呆到了晚上，于是突然不知怎么的，就决定拿着相机出去拍几张，雨夜的照片，顺便写了这样的一篇小杂谈，这篇杂谈其实没什么想说的，也并不是讨论什么宏大的技术哲学和人生态度，只是单纯想与你分享这一份，在繁忙的现代社会里难得的“静”。</p>
@@ -1635,12 +1652,12 @@ const IntList = List(i32); // 在编译期把 i32 类型传进去，直接生成
 <p>眼前看着这些歌词伴着雨声，思绪不由得发散。</p>
 <p>感觉自己在这些年里获得了很多东西，同时也失去了很多东西。获得了各种各样领域的知识、构建复杂系统的逻辑与能力、写下了以万字计的文章，得到了别人的尊重，找到了自己热爱的事物，没有辜负任何一个人甚至哪怕对自己的承诺，但是却在不知不觉之中，却丢失了什么东西，那究竟是什么呢？</p>
 <p>人们常说，大脑会美化过去的回忆，或许真的是这样吧。那就像回忆里的一道光，看得见，但当努力伸出双手时，却怎么也抓不着。有时候我会觉得，自己变成了一个无聊的大人，对一切都开始变得慢慢不再情绪化，学会了对自己不能掌控的事物允许自己放手,不该讲话的时候就不要说多余的话，也越来越认识到现实社会充满了无奈和不公；但有时候我又觉得自己还是个孩子，会因为种的花开了而开心一整天，会许愿早上剥一个完美的鸡蛋，成功的话今天会有好运气，看到操场上孩子们的笑容，会感觉唤醒了自己内心的某种东西，这种奇怪的感觉，究竟是什么呢？我无从得知。</p>
-<h2 id="目标遥不可及就想要快点看到终点"><a class="header" href="#目标遥不可及就想要快点看到终点">目标遥不可及就想要快点看到终点</a></h2>
+<h2 id="1-目标遥不可及就想要快点看到终点"><a class="header" href="#1-目标遥不可及就想要快点看到终点">1 目标遥不可及就想要快点看到终点</a></h2>
 <p>想起来大一刚入学的时候，我还什么都不会，甚至连自己应该学什么都完全不知道，就好像一个刚刚学会在泳池有用的人，就被突然扔进了大海里自生自灭。我当时非常焦虑，感觉自己不再是特殊的那一个，身边的同学们也要比自己优秀得多，这种断层式的“泯然众人矣”和“不知道自己应该做什么”的感觉，让我时常焦虑到睡不着。</p>
 <p>好在高中时自学的经历给我的底子，我花了整整大一上半个学期，才终于努力的弄清楚自己应该去学习什么。接下来又是笨拙的尝试，其实要论天赋，我并不是什么聪明人，甚至说我经常感觉自己很笨，很多事情学不明白，学得慢，我很羡慕那些聪明的同学们。</p>
 <p>还记得我大一上学了C++一个月之后，周末两天的时间我就泡在图书馆里，尝试用easyx来写了一个俄罗斯方块。那是一个很简单的游戏，总共只有差不多一千来行的代码，不过用现在我的话来讲，当时写的完全就是屎山，各种莫名其妙的类，还有固定死帧率的游戏循环，最搞笑的是如果改变帧率，游戏速度还会变快哈哈，被自己蠢到了，完全没有逻辑和架构可言，性能也极其差劲。</p>
 <p>不过这就是我的启蒙之旅，我的第一个作品。</p>
-<h2 id="不断着急挣扎的跑着"><a class="header" href="#不断着急挣扎的跑着">不断着急挣扎的跑着</a></h2>
+<h2 id="2-不断着急挣扎的跑着"><a class="header" href="#2-不断着急挣扎的跑着">2 不断着急挣扎的跑着</a></h2>
 <p>当我完成我的第一个作品之后，我又陷入了迷茫。</p>
 <p>整个大一下学期，我没有再学习什么新的技术，而是把很多时间花在了学数据结构、数据库、高等代数这些课上。其实，这是因为我不知道自己该做什么了，各种技术五花八门让人眼花缭乱，我该继续从什么开始学起呢？</p>
 <p>大二上学期开始，我稍微打起了一些精神，决定从web技术开始入手。我学习了nodejs，当时我还笨到花了很久才搞清楚nodejs和浏览器里的js的区别。</p>
@@ -1650,7 +1667,7 @@ const IntList = List(i32); // 在编译期把 i32 类型传进去，直接生成
 <p>这件事也真正让我开始意识到，我不能在这样继续下去了，我缺少一些真正的基本功。</p>
 <p>于是我再次放弃了继续写项目，而是开始研读书籍。我记不清楚从那时到现在，我已经读了多少书了。计算机组成、操作系统、计算机网络、编译原理、动手学深度学习、人工智能：一种现代方法、设计模式…等等等等。</p>
 <p>就这样，我朝着自己的目标不断挣扎着。</p>
-<h2 id="当看到了终点之时又开始遗憾起来"><a class="header" href="#当看到了终点之时又开始遗憾起来">当看到了终点之时，又开始遗憾起来</a></h2>
+<h2 id="3-当看到了终点之时又开始遗憾起来"><a class="header" href="#3-当看到了终点之时又开始遗憾起来">3 当看到了终点之时，又开始遗憾起来</a></h2>
 <p>时光飞逝，到了大三，当我接触了Rust之后，我真的发生了一次蜕变。</p>
 <p>记得一开始我写Rust的时候，几乎写几行就会报错一行，这种负反馈可真是折磨人的。我不知道尝试了多久，才把第一个简单的程序跑通，这语言，可真太难伺候了！</p>
 <p>但当相处久了之后，你会爱上这门语言。他会交给你真正的代码应该怎么写，强制你提前思考架构应该如何划分。甚至我还接触了Bevy，为它所着迷，甚至决定给他写一本书（至今我仍然在写，写了十万字了）。</p>
@@ -1666,7 +1683,7 @@ const IntList = List(i32); // 在编译期把 i32 类型传进去，直接生成
 <p>我们程序员可以轻易的把外卖员的工作抽象为时间、路线和报酬；轻易的用着色器渲染一个绚烂的花朵；轻易的把几十万字的交响乐之雨剧本写进无数的二进制中保存。</p>
 <p>可是，抚养家庭的外卖员在雨夜的艰辛，写不尽二进制的数字里；花朵绽放的香气和生命力，写不尽GPU的着色器里；人生的感情抉择与爱，也同样写不尽if-else里…</p>
 <p>这个世界上，还存在不可言说之物吗？那，又是什么呢？</p>
-<h2 id="还想一直待在这里还想继续不停的跑下去"><a class="header" href="#还想一直待在这里还想继续不停的跑下去">还想一直待在这里，还想继续不停的跑下去</a></h2>
+<h2 id="4-还想一直待在这里还想继续不停的跑下去"><a class="header" href="#4-还想一直待在这里还想继续不停的跑下去">4 还想一直待在这里，还想继续不停的跑下去</a></h2>
 <p>研究生开学以来，我一直都在寻找着那些不可言说之物。我不再执念于做逻辑世界里的上帝，开始寻找那些“写不进二进制、写不进着色器、写不进 if-else”的东西，但是那究竟是什么呢？这正是我创建这个仓库的目的——寻找那些不可言说之物。</p>
 <p>我尝试了很多新的爱好，我开始学《植物生理学》去养花，去学摄影，捕捉我看到的美丽。在这些瞬间中，我一次又一次的被生命和自然所震撼，生命是如此的顽强，就像我拯救的太阳花——哪怕已经干旱到全身发红没有几片枝叶，也要拼尽全力在生命的最后绽放出自己最后的花朵。</p>
 <p>这件事极大的震撼了我，促使我开始重新思考，生命的意义是什么呢？这个问题实在是如同深渊，当你凝视深渊的时候，深渊也在凝视你。</p>
@@ -1729,48 +1746,85 @@ const IntList = List(i32); // 在编译期把 i32 类型传进去，直接生成
 <p>至今，我仍在尝试着努力去做一个完整的人，做一个能够绽放就要努力绽放的花朵。</p>
 <p>未来的我，你又会是什么样子呢？还在尝试努力去做一个完整的人吗？</p>
 <p>2026年11月04日。</p>
-<div style="break-before: page; page-break-before: always;"></div>
-<h1 id="自述阶段性总结和一些小想法"><a href="#自述阶段性总结和一些小想法" class="header">自述：阶段性总结和一些小想法</a></h1>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css">
-<h2 id="阶段性总结和一些小想法"><a class="header" href="#阶段性总结和一些小想法">阶段性总结和一些小想法</a></h2>
-<p>本篇写于2026年11月16日，主要是本人对于近期事务的一些总结，还有一些新的想法。</p>
-<h3 id="近期总结"><a class="header" href="#近期总结">近期总结</a></h3>
-<p>啊哈，最近真是忙啊，横向课题一堆破事堆积成山，又是写标书（虽说这个主要不是我写的），又是做Demo↓，又是上课，又是开一大堆会——累死。</p>
-<p><img src="img/demo.png" alt="demo"></p>
-<p>做这个匹配定位Demo可把我愁坏了，突然要的非常急，工作量又非常大。</p>
-<p>我真搞不懂这甲方，明明项目都还没开始，也没开始招标，甚至很多文书都还没有写完，就什么都要看，什么技术都要问，虽然我能理解这说明他们很担心而且是想做成事的，但是也总给我一种想要空手套白狼的感觉。</p>
-<p>老师和甲方画饼，甲方要实现，实现就交给我，最后活全都变成我的工作了💢</p>
-<p>更何况我的手头上什么都没有——没有数据，没有帮手，没有时间，这简直是难为人。光是写这些cesium和vue的页面还好，但是自己找数据自己处理真的是花了我很久的时间。从航片自己生成DOM和DEM和三维模型、自己写程序生成航线、自己调用模型处理数据、自己制定接口格式和数据结构、自己切片地图转换格式、自己部署地图瓦片服务器、自己写整个cesium页面的动画逻辑……</p>
-<p>要不是因为我的平台之前就写了一部分，这个工作量是根本不可能写完的。</p>
-<p>可是一想到这些东西写了只是为了看一眼然后丢掉，我就很气愤，毫无意义的工作——每天要写十几个小时的代码，就为了弄出来这么一个看一眼然后丢掉的东西。</p>
-<p>感觉自己真是老了，才一两周这样强度的加班，这几天早上起来浑身就没力气，从前明明一两个月都能干下去。这几天早上起来感觉自己的身体已经在抗议了，浑身酸痛无力。</p>
-<p>这是一种肉体上的疲惫，和精神上的疲惫还不太一样。应该是高强度的工作导致神经过度处于兴奋状态，最后存储的神经递质耗尽，神经系统产生了疲劳？之前我在本科的时候，也有过这种感受。从前一般给自己放假一段时间什么都不做过个三四天就能恢复过来了，万幸的是休息了两天，现在感觉好很多了。</p>
-<hr>
-<p>说来，最近买来了一本叔本华的《人生的智慧》这本书来看，这本书取自于他的晚年著作《附录和补遗》。小小的一本书其实也不多，只有两百来页。</p>
-<p>虽然迫于上周太忙了只看了前几章，但是<strong>这本书却让我对叔本华有了极大的改观。</strong></p>
-<p>从前我以为叔本华的哲学就是悲观和禁欲哲学，毕竟他的名句，大概就是这样的意思：“人生就像钟摆，在痛苦和无聊之间来回摆动，欲望得不到满足就是痛苦，得到了满足就很快变得无聊，所以人要禁欲。”</p>
-<p>这听起来真的很像厌世哲学家，毕竟叔本华对于普通人的态度就是——绝大多数人都是浑浑噩噩的毫无意义的过完一生，但是这本书后面补充的那些让我开始重新审视这些言论。</p>
+<div style="break-before: page; page-break-before: always;"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css">
+<h1 id="花之旅"><a class="header" href="#花之旅">花之旅</a></h1>
+<h2 id="1-养花的起因"><a class="header" href="#1-养花的起因">1 养花的起因</a></h2>
+<p>为什么我会去养花呢？</p>
+<p>我喜欢大自然，这是从很久之前就已经定下的事情了。</p>
+<p>记得小时候，我总是准时坐到电视机前，打开CCTV10科教频道，为《大真探》节目里的各种自然挑战而着迷，贝爷的《‌荒野求生》、德爷的《单挑荒野》、杰瑞米瓦德的《河中探秘》，这些纪录片给小小的我就种下了一个对自然保持好奇心的种子。</p>
+<p>“我是贝尔·格里尔斯，我要向你展示怎样才能在地球上某些最极端、最危险的地方求生。”</p>
+<p>“我是埃德·斯塔福德，我将在XX生存XX天。”</p>
+<p>“我是杰瑞米·瓦德，生物学家兼极限钓鱼迷，水生生物侦探，出色的垂钓者。”</p>
+<p>没有一个男孩子小时候能够抵抗这样的诱惑，小时候的我也不例外，但是这些纪录片拍摄的重点并不在于介绍自然，而是征服自然和探险，看起来好像也养花也没有什么关系。</p>
+<p>事情的转变发生在大学时期，这时的我终于有了足够的空闲时间能摆脱功课和学业，充分去探索自己真正感兴趣的事情。人们总是会说，时间到了就会遇到的，在这里我遇到了世界上最顶尖的自然纪录片《地球脉动》系列，《蓝色星球》系列，《绿色星球》。这些纪录片深深的冲击到了我，原来在人类钢筋水泥之外世界，还存在着这样的自然。</p>
+<p>在最后，纪录片的主题总是会突然变化，从“这世界多美丽”转到“这世界还剩下多少”。</p>
+<p>《地球脉动》里讲到“城市让动物们无处可去，我们是否有能力建设与自然更和谐的城市”，“拯救物种的挑战，不能只交给少数几个逆流而上的英雄个体”；《蓝色星球》里讲到“信天翁父母把塑料喂给雏鸟、海豚的母乳里有污染物、珊瑚正在消失”；《绿色星球》里讲到“我们可以和植物一起，让世界更绿、更野一点……植物是我们最古老的盟友。”</p>
+<p>这些事情太远，太复杂，我无能为力，需要政府和企业那样的集中力量才能够改善。</p>
+<p><strong>但是我也想做些什么，我又可以做到什么呢？</strong></p>
+<p>直到半年前，在各种项目和事物的轮番轰炸下，我终于受够了每天坐在电脑面前写着冰冷的代码、受够了出差时和复杂多样的人类扯皮沟通，受够了我这一成不变的生活。</p>
+<p>我做出了这个决定，重新捡起了这个梦想——去追寻真正的自然，去让这个世界因为我的存在变得更加美好一些。</p>
+<p>养花的选择来自于我在《绿色星球》最后一集里大卫爱登堡呼吁的一句话。</p>
 <blockquote>
-<p>“常人的生活引向浑噩、呆滞，因为他们的全部心理都是涉及他们的个人安逸的那些渺小利益，因此用于应付各种各样的厄苦、困顿。所以，一旦他们停止为这些目标操劳，并且不得不返回他们的自身内在时，那难以忍受的无聊就向他们袭来。”</p>
-<p>“一个精神丰富的人完全在孤身一人的时候，沉浸于自己的精神世界，自得其乐；但对于一个呆滞、麻木的人，接连不断的变换着聚会、看戏、出游、消遣都无法驱走那折磨人的无聊。”</p>
-<p>“如果一个人能够享有自己卓越的、与众不同的精神个性所带来的乐趣，那么，对于他来说，普通大众所追求的大部分乐趣都是纯属多余的，甚至只是烦恼和累赘。”</p>
-<p>“人的精神思想财富越优越和显著，留给无聊的空间就越小。”</p>
-<p>“我们大致上可以发现：一个人对于人的交往的热衷程度，与他贫乏的思想和总体的平庸成正比。<strong>人们在这个世界上要么选择独处，要么选择庸俗，除此之外，再没有更多别的选择了。</strong>”</p>
-<p>“一个内心丰富的人对于外在世界确实别无他求，除了这一否定特性的礼物——闲暇。他需要闲暇去培养和发展自己的精神才能，享受自己的内在财富。这样，他的要求就是在自己的一生中，每天每时都可以成为自己。当一个人注定要把自己的精神印记留给整个人类，那么，对这个人只有一种幸福或者一种不幸可言，那就是能够完美发掘、培养自己的才能，得以完成自己的杰作，或者受到阻挠而不能这样做。除此之外，所有其他的别的对于他来说都是无关紧要的。”</p>
+<p>“几个世纪以来，我们一直在剥夺野生植物繁衍所需的空间与时间；这让植物受损，最终也让我们自己受损。我们与植物的关系在历史上一直在变，现在必须再变一次。无论是我们吃什么、种什么，还是我们喜欢什么，我们都必须与植物合作，让世界更绿一点、更野一点。如果做到，我们的未来会更健康、更安全，而且按我的经验，也会更快乐。植物毕竟是我们最古老的盟友；一起，我们能让这颗星球更绿。”</p>
 </blockquote>
-<p>虽然其中有些话包含了一些批评常人的态度，但仔细想来，我不得不的承认这些话是正确的。甚至某些程度上，我自己的社交和经历也正印证了这些话吧。</p>
-<p><strong>与我而言也是同样的，我喜欢闲暇，闲暇是我创造自己的作品的最大的动力，写文章也好，做项目也罢，不是为了去证明什么，也不是为了博取金钱和名利，只是因为我享受这样的尽情绽放自己的过程吧。</strong></p>
-<p>大抵我也终于能够说服自己，接受自己的特殊个性，接受自己不像大家一样出去聚餐，接受自己对所有的娱乐都不感兴趣，接受自己沉浸在自己的世界里了。</p>
-<h3 id="新想法"><a class="header" href="#新想法">新想法💡</a></h3>
-<p>有时候感觉我像个灾星一样，用什么AI，那个AI就算力不足要收紧政策了。</p>
-<p>之前用过一段时间GPT，但免费的GPT现在已经只能聊几句而且变得极其呆板了。之后切换到了Gemini，然后前段时间Gemini也放弃了免费用户，只留了一个很基础很白痴的模型给用。然后我又切换到了Deepseek，结果前几天ds也因为算力不足，给免费用户设置了限额。</p>
-<p>虽然我对于AI的要求不是那么高，因为很多事情我都喜欢亲力亲为，但是这些信号无疑也在说明一些事情。</p>
-<p>明明算力价格这些年来看是一直在下降，可是为什么算力缺越来越不够了呢？因为人越来越懒了。正如我前面所写的，人的大脑思考是极其耗能的，一旦有了偷懒的捷径，就会放弃思考。哪怕所面临的这任务，其实本来只是轻而易举的小事也一样。</p>
-<p><strong>至少短期来看，算力在以后是只会越来越不足的，因为算力存在极限，而人的懒惰是无限的。</strong></p>
-<p>我一直都反对agent那样的全代理式的保姆ai，自己至今也从来没用过，也没有为AI花过一分钱。我不需要AI有多么聪明，因为所有的写代码都是我亲自制定架构→我制定接口→我设计布局→我写模板或者范例。只有简单到我确信只是纯粹的工作量或者很常见的需求，我才会从聊天框里让AI编写代码。</p>
-<p>这样的习惯让我受益至今，不过最近的这些政策收紧也让我思考了很多事情。</p>
-<p>我决定要写一个自己的agent客户端——一个转为强控制和高追求开发者设计的受控coding专用agent。不过与其说是agent，不如说是根据我的习惯和标准，设计的一套ai开发工具软件吧。</p>
-<p>这样的萌芽已经在我的心里产生了。</p>
+<p><strong>我想这就是我能做的，让这颗星球更绿一点。</strong></p>
+<h2 id="2-生命的奇迹"><a class="header" href="#2-生命的奇迹">2 生命的奇迹</a></h2>
+<p>一开始养花十分的不顺利，我遭受过很多的失败。</p>
+<p>当时正直盛夏的七八月份，地面气温能达到几乎四十度。我尝试种植过太阳花、万寿菊、金盏花、向日葵等等这些耐旱植物，但这个盛夏的残酷温度远超我的想象。</p>
+<p>幼苗时期的花朵们实在太过弱小，只要稍不注意在外面晒一个下午，就会因为高温而徒长甚至最后夭折，这些经历让我真的很沮丧，甚至认为自己不适合养花准备放弃。</p>
+<p>可是，我就不信我种不活，靠着这股不服输的劲，在九月份研究生开学之后，我准备在学校里再尝试一次。这一次我做足了准备，我一边开始准备种植购买种子、土壤、花盆，一边还学习了上千页的园艺学教材《英国皇家园艺手册》和生物学教材《植物生理学》，我相信这一次我能够把这些花朵们照顾好。</p>
+<p>我的研究生宿舍刚好分配在七楼，在往上一层就是宿舍楼顶，拥有着拉满的光照和通风条件，楼顶还有着大量被前代学姐学长们遗弃的花，虽然大多数都因为武汉的高温而彻底死去了，但是还有几株在顽强的活着——一盆月季和一盆太阳花。</p>
+<p>有时，我不得不确信命运这种东西是存在的，因为这两盆花对我来说，就仿佛命中注定一般。</p>
+<p>当我找到这盆太阳花的时候，她因为高温和失水，已极端瘦弱并通体通红，甚至已经完全看不任何绿色了。这是她为了应对极端恶劣的环境，主动舍弃了自己所有的分枝，分解叶绿素合成花青素来在这样毒辣的太阳下保命。</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th><img src="img/花之旅/太阳花1.jpg" alt="太阳花1" /></th><th><img src="img/花之旅/太阳花2.jpg" alt="太阳花2" /></th></tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+<p>当时，我以为她已经到达极限马上枯死了，于是就只是把浇花剩下的水往里倒了一点，祈求她自求多福，就将其留在了原地自生自灭，但让我震惊的是，仅仅在这之后过了两天，她开花了。</p>
+<p>那是两朵鲜红的花朵，是植物在极端环境下的应激开花。先前的环境实在太苦太恶劣，她认为自己马上就要活不下去了，而倒下去的这点水便成了她最后的救命稻草。</p>
+<p>为了在环境好转的这短暂瞬间，抓住机会开花结果把生命延续下去，她做出了这样的决定——哪怕开完这朵花之后自己仅存的营养会彻底耗尽而死去，也要把代表生命希望的种子结出来传递下去。</p>
+<p>面对这样一株顽强的花朵，我又怎能不动容？</p>
+<p>一股深深的罪恶感席卷我的全身，我不应该这样辜负一个顽强绽放的生命。于是我把她认养了起来，掐掉她的花苞，重新给她换了土浇了水，而仅仅一个月之后，她就恢复成了绿油油的样子并绽放出了更美丽的花朵。</p>
+<hr>
+<p>当我找到这株月季的时候，她身边的其他月季已经全部因为高温和干旱而枯死了，只有她还在顽强的活着。</p>
+<p>残酷的高温让她的茎间极度缩短无法伸长，大量的芽已经完全坏死，只剩下几片绿叶还在勉强的进行光合作用，很难相想象在这40度的楼顶上，她是如何坚持到今天的。</p>
+<p>为了救下这朵可怜的月季，我剪掉了她所有坏死的枝干和枯叶，只保留了这三个绿色的主干和几片绿叶。</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th><img src="img/花之旅/月季1.jpg" alt="月季1"></th><th><img src="img/花之旅/月季2.jpg" alt="月季1"></th></tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+<p>月季的生命力远超我的想象，只要还有一点可能，她就能够顽强的活下去。</p>
+<p>在修剪完并重新换土浇水的半个月内，她没有任何变化，这是她在地下悄悄重新生长根系积攒能量，准备给我一个巨大的惊喜。果不其然，在之后的某一天里，她爆芽了，所有的芽点猛地爆发式生长，在短短的一个月内重新生长出了许许多多的侧枝还有巨大的笋芽，还开出了两朵粉红色的、鲜艳、美丽的花朵。</p>
+<hr>
+<p>我总觉得，这是命运的相遇，因为一切都是如此的巧合。</p>
+<p>如果我没有在暑假做出这个养花的决定，如果我的研究生宿舍没有分配到这栋宿舍的七楼，那么她们将会在其他人的忽视中走向死亡；如果我没有顺手浇下去那一点水，如果我没有注意到那两朵红色的花朵，那么她们会在无人在意的角落耗尽自己的生命；如果我再晚来一段时间，如果他们没能撑到九月份而死去，那她们就会被宿舍阿姨当作垃圾彻底销毁。</p>
+<p>可是，我来了，我看到了，我行动了，她们等到了，<strong>这难道不是命运，不是生命的奇迹吗？</strong></p>
+<h2 id="3-花之旅"><a class="header" href="#3-花之旅">3 花之旅</a></h2>
+<p>在我养花的这短短几个月里，这些花朵们给我的生活带来了真正的色彩，这是我从前的生命里从未体验过的感觉，她们就像我的孩子一样。</p>
+<p>从前的我喜欢雨天，因为雨天有泥土的气息和清凉，但现在还多了一件事——担心我的花朵们会不会闷根；从前出差我只会担心学业和课程被耽误，而现在还多了一件事——担心我的花朵们会不会缺水。</p>
+<p><strong>生活的旅程也是花朵的旅程，多了一株花，就多了一份与自然和世界的联系，旅程就多了一份牵挂。</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th><img src="img/花之旅/蝴蝶.jpg" alt="蝴蝶" /></th><th><img src="img/花之旅/万寿菊.jpg" alt="万寿菊" /></th></tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+<p>许多的养花人不喜欢蝴蝶和蜜蜂，甚至驱赶他们，因为授粉会导致花朵的枯萎和结果。</p>
+<p>但我喜欢这些花之精灵们，这些精灵们的到来让我明白了一件事——<strong>花朵的意义，或许不只是让这颗星球更绿一点，还在于给这些精灵们，在城市里留存一份善意。</strong></p>
+<p>我喜欢我的花朵们，她们给我的生活带来了真正的色彩，这是GPU着色器写不出的、生命的色彩。</p>
+<p>我喜欢我的花朵们，她们给我的生活带来了真正的芳香，这是任何香水都没有的、生命的气息。</p>
+<p>我喜欢我的花朵们，我的生活不是孤芳自赏，花朵们让我枯燥的生活与自然小精灵们相连接，这是任何成就与认可都无法带来的归属感，</p>
+<p><strong>我想这就是我为什么喜欢这些花朵的原因，我的花之旅。</strong></p>
 
                     </main>
 
@@ -1795,6 +1849,22 @@ const IntList = List(i32); // 在编译期把 i32 类型传进去，直接生成
         <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
         <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
 
+        <!-- Livereload script (if served using the cli tool) -->
+        <script>
+            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
+            const socket = new WebSocket(wsAddress);
+            socket.onmessage = function (event) {
+                if (event.data === "reload") {
+                    socket.close();
+                    location.reload();
+                }
+            };
+
+            window.onbeforeunload = function() {
+                socket.close();
+            }
+        </script>
 
 
         <script>
